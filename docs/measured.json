@@ -1,0 +1,85 @@
+{
+ "machine": "Darwin arm64",
+ "python": "3.12.14",
+ "date": "2026-12-26",
+ "models": {
+  "constant": {
+   "reviews": 964,
+   "products": 455,
+   "mae": 1.324,
+   "mae_low": 1.23,
+   "mae_high": 1.425,
+   "kappa": 0.0,
+   "kappa_low": 0.0,
+   "kappa_high": 0.0,
+   "calibration_gap": 0.027,
+   "abstention": {
+    "answered": 0.0,
+    "mae_answered": 0.0,
+    "mae_left": 1.324
+   },
+   "load_s": 0.0,
+   "median_ms": 0.004,
+   "p95_ms": 0.005,
+   "peak_memory_mb": 86,
+   "disk_mb": 0.0
+  },
+  "words": {
+   "reviews": 964,
+   "products": 455,
+   "mae": 0.648,
+   "mae_low": 0.6,
+   "mae_high": 0.701,
+   "kappa": 0.781,
+   "kappa_low": 0.751,
+   "kappa_high": 0.81,
+   "calibration_gap": 0.041,
+   "abstention": {
+    "answered": 0.746,
+    "mae_answered": 0.505,
+    "mae_left": 1.069
+   },
+   "load_s": 0.002,
+   "median_ms": 0.033,
+   "p95_ms": 0.079,
+   "peak_memory_mb": 87,
+   "disk_mb": 0.16
+  },
+  "language_model": {
+   "reviews": 964,
+   "products": 455,
+   "mae": 0.634,
+   "mae_low": 0.592,
+   "mae_high": 0.676,
+   "kappa": 0.798,
+   "kappa_low": 0.773,
+   "kappa_high": 0.821,
+   "calibration_gap": 0.039,
+   "abstention": {
+    "answered": 0.78,
+    "mae_answered": 0.499,
+    "mae_left": 1.113
+   },
+   "gain_over_words": {
+    "stars": 0.015,
+    "low": -0.037,
+    "high": 0.062
+   },
+   "synthetic_on_real": {
+    "reviews": 964,
+    "products": 455,
+    "mae": 1.303,
+    "mae_low": 1.235,
+    "mae_high": 1.372,
+    "kappa": 0.344,
+    "kappa_low": 0.296,
+    "kappa_high": 0.39
+   },
+   "load_s": 0.43,
+   "median_ms": 3.211,
+   "p95_ms": 10.273,
+   "peak_memory_mb": 753,
+   "disk_mb": 127.5
+  }
+ }
+}
