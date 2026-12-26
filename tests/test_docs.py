@@ -44,7 +44,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 # The language of figures and page.
 # The builder of figures and page, importable after the line above.
 import build_docs
-import words
+import words  # the module that knows the language of the page
 
 # Both versions of the main document.
 READMES = {"en-GB": ROOT / "README.md", "pt-BR": ROOT / "README.pt-BR.md"}
