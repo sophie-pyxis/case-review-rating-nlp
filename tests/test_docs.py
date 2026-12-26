@@ -41,7 +41,6 @@ ROOT = Path(__file__).resolve().parents[1]
 # The tools are scripts, so their folder is added by hand.
 sys.path.insert(0, str(ROOT / "tools"))
 
-# The language of figures and page.
 # The builder of figures and page, importable after the line above.
 import build_docs
 import words  # the module that knows the language of the page
