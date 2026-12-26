@@ -132,24 +132,22 @@ def test_links_between_documents_work() -> None:
 # Two languages drift apart when only one of them is edited.
 def test_every_document_exists_in_both_languages() -> None:
     """The Portuguese folder has the same files, and each document links to the other version."""
-    # English documents of docs/ and its records.
-    english = {
-        file.relative_to(ROOT / "docs") for file in [*(ROOT / "docs").glob("*.md"), *(ROOT / "docs/adr").glob("*.md")]
-    }
-    # Their Portuguese versions.
-    portuguese = {file.relative_to(ROOT / "docs/pt-BR") for file in (ROOT / "docs" / "pt-BR").rglob("*.md")}
+    # English is the default, so its files are directly in docs/.
+    folder = ROOT / "docs"
+    # Guides first, decision records second.
+    files = [*folder.glob("*.md"), *(folder / "adr").glob("*.md")]
+    # Names relative to the folder can be compared between languages.
+    english = {file.relative_to(folder) for file in files}
+    # The Portuguese versions.
+    translated = [*(folder / "pt-BR").rglob("*.md")]
     # The same names on both sides.
-    assert english == portuguese
-    # All documents with a switch.
-    files = [*READMES.values(), *(ROOT / "docs").rglob("*.md")]
-    # The switch is the first line, in both directions.
-    missing = [
-        file.name
-        for file in files
-        if "**English**" not in (top := file.read_text("utf-8").splitlines()[0]) and "**Português**" not in top
-    ]
-    # The names of the documents without a switch.
-    assert missing == []
+    assert english == {file.relative_to(folder / "pt-BR") for file in translated}
+    # The switch is the first line of every document.
+    for file in [*READMES.values(), *files, *translated]:
+        # Only the first line counts, because a reader sees it first.
+        first = file.read_text(encoding="utf-8").splitlines()[0]
+        # The language of the file is bold, the other one is a link.
+        assert first.startswith("**English** | [") or first.endswith("| **Português**"), file.name
 
 
 # The simulator repeats the arithmetic in another language, so it needs a proof.
@@ -167,10 +165,10 @@ def test_the_simulator_rates_like_python(name: str) -> None:
     rate = "(text) => { const r = Reader.rate(model, text); return { ...r, ok: Reader.answers(r, limit) }; }"
     # Printed as one JSON line for Python.
     call = f"console.log(JSON.stringify(cases.map({rate})));"
-    # Text goes in through the standard input, so no quoting is needed.
-    ran = subprocess.run(
-        ["node", "-"], input=f"{source}\n{data}\n{call}", capture_output=True, encoding="utf-8", check=True
-    )
+    # The whole script goes in through the standard input, so no quoting is needed.
+    script = f"{source}\n{data}\n{call}"
+    # An error inside Node fails the test through check=True.
+    ran = subprocess.run(["node", "-"], input=script, capture_output=True, encoding="utf-8", check=True)
     # The Python model with the same rounded numbers.
     model = WordModel.load(json.dumps(exported[name]))
     # Compare text by text.
