@@ -8,6 +8,8 @@ Predicting a 1 to 5 rating from a Portuguese review, with an honest test. **[Ope
 
 > **Mentoring case study.** Inspired by hiring challenges I have taken and by processes I have run, in the legal technology sector. Rewritten from scratch with synthetic and public data and not affiliated with any company. I have 12+ years in data, including research, and have led and hired data teams.
 
+> **Why this repository was rebuilt.** It replaces an earlier version of mine. In 2026 I rebuilt the architecture, code, tests and documentation with the standards I learned in practice and now teach as a mentor. The result is a case to study, present and discuss.
+
 ## The problem in one minute
 
 How many stars did a customer give, if we only read the text? The model is the easy part. The hard part is a test that you can believe.
