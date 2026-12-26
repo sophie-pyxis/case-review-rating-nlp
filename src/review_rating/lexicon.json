@@ -1,0 +1,70 @@
+{
+  "about": "Words for the synthetic reviews. 'known' words may appear for any product. 'new' words appear only for products of the test side at the last realism level. Adjectives are written as masculine/feminine.",
+  "phrases": {
+    "1": ["péssimo, não funciona", "veio quebrado", "dinheiro jogado fora", "não recomendo"],
+    "2": ["qualidade ruim", "decepcionou", "demorou muito e é fraco", "esperava mais"],
+    "3": ["razoável", "cumpre o básico", "nada demais", "é ok pelo preço"],
+    "4": ["muito bom", "gostei bastante", "boa qualidade", "atende bem"],
+    "5": ["excelente, amei", "perfeito", "superou as expectativas", "recomendo muito"]
+  },
+  "phrase_facts": ["comprei para presente", "chegou na terça", "a cor é azul", "uso todos os dias"],
+  "aspects": {
+    "known": ["o som", "a bateria", "a imagem", "o acabamento", "o tecido", "o motor", "a tampa", "o material", "a entrega", "o tamanho", "a embalagem", "o preço", "a montagem", "o cabo", "a tela", "o atendimento", "o cheiro", "a costura", "o manual", "a cor"],
+    "new": ["a fritura", "o forro", "a dobradiça", "o sinal", "a sucção", "o encaixe", "a palmilha", "o teclado", "a vedação", "o estofado", "a lanterna", "o fecho"]
+  },
+  "adjectives": {
+    "known": {
+      "-2": ["péssimo/péssima", "horrível/horrível", "terrível/terrível", "lamentável/lamentável", "vergonhoso/vergonhosa"],
+      "-1": ["ruim/ruim", "fraco/fraca", "decepcionante/decepcionante", "frágil/frágil", "mal feito/mal feita"],
+      "0": ["razoável/razoável", "mediano/mediana", "comum/comum", "aceitável/aceitável", "simples/simples"],
+      "1": ["bom/boa", "legal/legal", "bonito/bonita", "prático/prática", "agradável/agradável"],
+      "2": ["excelente/excelente", "ótimo/ótima", "perfeito/perfeita", "maravilhoso/maravilhosa", "incrível/incrível"]
+    },
+    "new": {
+      "-2": ["pavoroso/pavorosa", "deplorável/deplorável", "um lixo/um lixo"],
+      "-1": ["capenga/capenga", "meia-boca/meia-boca", "chinfrim/chinfrim"],
+      "0": ["passável/passável", "sem graça/sem graça", "mais ou menos/mais ou menos"],
+      "1": ["bacana/bacana", "caprichado/caprichada", "jeitoso/jeitosa"],
+      "2": ["impecável/impecável", "sensacional/sensacional", "fantástico/fantástica"]
+    }
+  },
+  "clauses": {
+    "known": {
+      "-2": ["quero meu dinheiro de volta", "veio quebrado e ninguém responde", "joguei dinheiro fora", "parou no segundo dia", "fujam desse produto"],
+      "-1": ["esperava mais pelo preço", "fiquei decepcionada", "achei bem inferior à foto", "tive que improvisar para usar", "pensei em devolver"],
+      "0": ["cumpre o básico", "serve para o dia a dia", "faz o que promete e só", "dá para o gasto", "pelo preço está ok"],
+      "1": ["gostei bastante", "atende bem", "valeu a compra", "compraria de novo", "fiquei satisfeito"],
+      "2": ["superou as expectativas", "recomendo muito", "amei demais", "melhor compra do ano", "estou apaixonada"]
+    },
+    "new": {
+      "-2": ["virou peso de papel", "é propaganda enganosa", "foi direto para o conserto"],
+      "-1": ["deixou a desejar", "me deu dor de cabeça", "ficou devendo"],
+      "0": ["quebra um galho", "nem fede nem cheira", "está na média"],
+      "1": ["mandou bem", "vale cada centavo", "caiu como uma luva"],
+      "2": ["show de bola", "arrasou", "ficou um espetáculo"]
+    }
+  },
+  "negated": {
+    "-2": ["não funciona", "não recomendo", "nunca mais compro", "não presta", "não serve para nada"],
+    "-1": ["não é {good}", "não gostei", "não achei tão {great} como dizem", "nada {good}", "não vale o preço"],
+    "0": ["não é {great} nem {awful}", "não é ruim, mas também não é bom", "nada demais", "não tem nada de especial"],
+    "1": ["não é {bad}", "não tenho do que reclamar", "não me arrependi", "não decepcionou", "nada {bad}"],
+    "2": ["não tem um defeito", "nunca vi nada tão {great}", "não troco por nenhum outro", "não poderia ser melhor"]
+  },
+  "irony": ["parabéns à loja, quebrou no primeiro dia", "que maravilha, dois meses esperando", "{great} para quem gosta de passar raiva", "adorei pagar caro por um enfeite", "nota dez em decepção", "{great}, só que ao contrário", "recomendo muito para os meus inimigos", "amei, principalmente quando parou de ligar", "superou as expectativas de tão ruim"],
+  "facts": ["comprei para {person}", "chegou {time}", "uso {time}", "a caixa veio {state}", "pedi {time}", "é para {person} usar em casa", "já tinha outro da mesma marca", "vi o anúncio {time}", "paguei no cartão", "retirei na loja"],
+  "slots": {
+    "person": ["minha mãe", "meu filho", "um presente", "o escritório", "minha avó", "a escola", "um amigo", "meu marido"],
+    "time": ["na terça", "no mês passado", "todos os dias", "no fim do ano", "semana passada", "depois de três dias", "no feriado", "em janeiro"],
+    "state": ["lacrada", "amassada", "com o manual", "em papel pardo", "com a nota"]
+  },
+  "links": {"same": [", ", ". ", " e ", "; "], "turn": [", mas ", ", porém ", ", só que ", ". Por outro lado, "]},
+  "short_forms": {"você": "vc", "muito": "mto", "porque": "pq", "também": "tb", "não": "n", "que": "q", "produto": "prod", "para": "pra", "demais": "dms", "está": "ta", "estou": "to", "bem": "bm", "comprei": "cmprei", "quando": "qdo"},
+  "regional": {
+    "-2": ["é uma desgraceira", "é paia demais", "que trem ruim"],
+    "-1": ["é meio fuleiro", "achei mei peba", "é bem mequetrefe"],
+    "0": ["dá pro gasto, uai", "é de boa, visse", "tá valendo, tchê"],
+    "1": ["é bão, sô", "é massa", "é tri bom"],
+    "2": ["é arretado demais", "é bom demais da conta", "bah, tri legal demais"]
+  }
+}
