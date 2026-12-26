@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 472" width="760" role="img" aria-labelledby="record-t record-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="record-t">One forbidden field would lift kappa from 0.78 to 0.85, and would be missing in production</title>
+<desc id="record-d">Fields of a review and which one reaches the model</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="472" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">One forbidden field would lift kappa from 0.78 to 0.85, and would be missing in</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">production</text>
+<g transform="translate(0 78)">
+<path d="M330 55L480 55" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(480 55) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.14s" begin="-0.00s" repeatCount="indefinite" path="M330 55L480 55"/></circle>
+<path d="M605 90L605 150" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(605 150) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.40s" repeatCount="indefinite" path="M605 90L605 150"/></circle>
+<path d="M605 216L605 272" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(605 272) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M605 216L605 272"/></circle>
+<path d="M175 198L175 303L480 303" fill="none" stroke="#a1a1aa" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(480 303) rotate(0)" fill="#a1a1aa"/>
+<circle class="dot" r="4.2" fill="#a1a1aa" aria-hidden="true"><animateMotion dur="5.86s" begin="-1.20s" repeatCount="indefinite" path="M175 198L175 303L480 303"/></circle>
+<rect x="20" y="10" width="310" height="188" rx="12" fill="#14181b" stroke="#38bdf8" stroke-width="1.4"/>
+<rect class="wave" x="20" y="10" width="310" height="32" rx="12" fill="#38bdf8" fill-opacity="0.2"/>
+<text x="34" y="31" font-size="14.5" font-weight="700" fill="#f2f4f3" text-anchor="start">Review</text>
+<text x="34" y="63" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="start">text</text>
+<text x="316" y="63" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">what the customer wrote</text>
+<text x="34" y="87" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="start">stars</text>
+<text x="316" y="87" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">1 to 5, the answer</text>
+<text x="34" y="111" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="start">recommends</text>
+<text x="316" y="111" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">given with the stars</text>
+<text x="34" y="135" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="start">product</text>
+<text x="316" y="135" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">group for the split</text>
+<text x="34" y="159" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="start">second</text>
+<text x="316" y="159" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">stars of a second person</text>
+<text x="34" y="183" font-size="13" font-weight="700" fill="#38bdf8" text-anchor="start">traits</text>
+<text x="316" y="183" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">irony, negation...</text>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="480" y="20" width="250" height="70" rx="12" fill="#14181b"/>
+<rect x="480" y="20" width="250" height="70" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="2.6"/>
+<rect x="486" y="30" width="4" height="50" rx="2" fill="#bef264"/>
+</g>
+<text x="500" y="51" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">texts()</text>
+<text x="500" y="70" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">the only way to a model</text>
+<path transform="translate(699 30) scale(.85)" d="M12 2l8 3v6c0 6-4 9-8 11-4-2-8-5-8-11V5zM8 12l3 3 5-6" fill="none" stroke="#bef264" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="480" y="150" width="250" height="66" rx="12" fill="#14181b"/>
+<rect x="480" y="150" width="250" height="66" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="486" y="160" width="4" height="46" rx="2" fill="#c084fc"/>
+</g>
+<text x="500" y="179" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Word model</text>
+<text x="500" y="198" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">words, pushes, four cuts</text>
+<path transform="translate(699 160) scale(.85)" d="M5 5l14 2-7 12zM5 3a2 2 0 1 0 .01 0M19 5a2 2 0 1 0 .01 0M12 17a2 2 0 1 0 .01 0" fill="none" stroke="#c084fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="480" y="272" width="250" height="62" rx="12" fill="#14181b"/>
+<rect x="480" y="272" width="250" height="62" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
+<rect x="486" y="282" width="4" height="42" rx="2" fill="#facc15"/>
+</g>
+<text x="500" y="299" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Measures</text>
+<text x="500" y="318" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">miss, kappa, groups</text>
+<path transform="translate(699 282) scale(.85)" d="M3 21h18M6 21v-7M11 21V9M16 21v-9M20 21V4" fill="none" stroke="#facc15" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="387.43" y="30" width="35.14" height="20" rx="6" fill="#0b0d0e"/>
+<text x="405" y="44.5" font-size="13" fill="#f2f4f3" text-anchor="middle">text</text>
+<rect x="612" y="110" width="65.69" height="20" rx="6" fill="#0b0d0e"/>
+<text x="644.845" y="124.5" font-size="13" fill="#f2f4f3" text-anchor="middle">only text</text>
+<rect x="612" y="234" width="54.12" height="20" rx="6" fill="#0b0d0e"/>
+<text x="639.06" y="248.5" font-size="13" fill="#f2f4f3" text-anchor="middle">ratings</text>
+<rect x="276.845" y="278" width="101.31" height="20" rx="6" fill="#0b0d0e"/>
+<text x="327.5" y="292.5" font-size="13" fill="#f2f4f3" text-anchor="middle">all other fields</text>
+</g>
+<line x1="20" y1="436" x2="740" y2="436" stroke="#2a3036"/>
+<text x="20" y="456" font-size="13" fill="#b9c3ca">Data model. The table shows the stored fields. Only the text goes through the door to the model.</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" role="img" aria-labelledby="groups-t groups-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="groups-t">Long reviews look hardest, 0.79 stars of miss against 0.60, but the intervals still touch</title>
+<desc id="groups-d">Average miss in nine groups</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="460" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Long reviews look hardest, 0.79 stars of miss against 0.60, but the intervals</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">still touch</text>
+<g transform="translate(0 78)">
+<text x="20" y="22" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">up to 10 words</text>
+<text x="290" y="22" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="end">213</text>
+<rect class="breathe" x="305" y="6" width="240.4" height="22" rx="5" fill="#c084fc" fill-opacity=".7"/>
+<path d="M507.8 17H584.6" stroke="#fff" stroke-width="2.4"/>
+<text x="594.6" y="22" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.60</text>
+<text x="20" y="56" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">11 to 30 words</text>
+<text x="290" y="56" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="end">556</text>
+<rect class="breathe" x="305" y="40" width="247.6" height="22" rx="5" fill="#c084fc" fill-opacity=".7"/>
+<path d="M529.4 51H577.8" stroke="#fff" stroke-width="2.4"/>
+<text x="587.8" y="56" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.62</text>
+<text x="20" y="90" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">more than 30 words</text>
+<text x="290" y="90" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="end">195</text>
+<rect class="breathe" x="305" y="74" width="314" height="22" rx="5" fill="#c084fc" fill-opacity=".7"/>
+<path d="M577.8 85H664.2" stroke="#fff" stroke-width="2.4"/>
+<text x="674.2" y="90" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.79</text>
+<text x="20" y="124" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">with a negation word</text>
+<text x="290" y="124" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="end">412</text>
+<rect class="breathe" x="305" y="108" width="283.6" height="22" rx="5" fill="#6ee7b7" fill-opacity=".7"/>
+<path d="M557.4 119H621.8" stroke="#fff" stroke-width="2.4"/>
+<text x="631.8" y="124" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.71</text>
+<text x="20" y="158" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">no negation word</text>
+<text x="290" y="158" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="end">552</text>
+<rect class="breathe" x="305" y="142" width="241.2" height="22" rx="5" fill="#6ee7b7" fill-opacity=".7"/>
+<path d="M520.6 153H572.6" stroke="#fff" stroke-width="2.4"/>
+<text x="582.6" y="158" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.60</text>
+<text x="20" y="192" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">internet spelling</text>
+<text x="290" y="192" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="end">124</text>
+<rect class="breathe" x="305" y="176" width="264.4" height="22" rx="5" fill="#38bdf8" fill-opacity=".7"/>
+<path d="M513.8 187H630.2" stroke="#fff" stroke-width="2.4"/>
+<text x="640.2" y="192" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.66</text>
+<text x="20" y="226" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">standard spelling</text>
+<text x="290" y="226" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="end">840</text>
+<rect class="breathe" x="305" y="210" width="258.4" height="22" rx="5" fill="#38bdf8" fill-opacity=".7"/>
+<path d="M541.4 221H584.2" stroke="#fff" stroke-width="2.4"/>
+<text x="594.2" y="226" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.65</text>
+<text x="20" y="260" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">rare product (1 or 2 reviews)</text>
+<text x="290" y="260" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="end">435</text>
+<rect class="breathe" x="305" y="244" width="248.4" height="22" rx="5" fill="#fb923c" fill-opacity=".7"/>
+<path d="M523 255H584.2" stroke="#fff" stroke-width="2.4"/>
+<text x="594.2" y="260" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.62</text>
+<text x="20" y="294" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">popular product (10 or more)</text>
+<text x="290" y="294" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="end">320</text>
+<rect class="breathe" x="305" y="278" width="260" height="22" rx="5" fill="#fb923c" fill-opacity=".7"/>
+<path d="M531 289H603.4" stroke="#fff" stroke-width="2.4"/>
+<text x="613.4" y="294" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0.65</text>
+</g>
+<line x1="20" y1="406" x2="740" y2="406" stroke="#2a3036"/>
+<text x="20" y="426" font-size="13" fill="#b9c3ca">Chart of results. Bars show the average miss in stars, white lines the 95% interval. Lines that overlap prove no</text>
+<text x="20" y="444" font-size="13" fill="#b9c3ca">difference.</text>
+</svg>

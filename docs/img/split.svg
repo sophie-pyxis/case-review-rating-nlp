@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 490" width="760" role="img" aria-labelledby="split-t split-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="split-t">Before, 100% of the test texts had been read in training. Now none has</title>
+<desc id="split-d">Two flows from reviews to training and test</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="490" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Before, 100% of the test texts had been read in training. Now none has</text>
+<g transform="translate(0 54)">
+<rect x="10" y="4" width="360" height="376" rx="16" fill="#f87171" fill-opacity="0.05" stroke="#f87171" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<rect x="390" y="4" width="360" height="376" rx="16" fill="#6ee7b7" fill-opacity="0.05" stroke="#6ee7b7" stroke-opacity="0.55" stroke-dasharray="5 5"/>
+<path d="M140 110L140 150L105 150L105 190" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(105 190) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.00s" repeatCount="indefinite" path="M140 110L140 150L105 150L105 190"/></circle>
+<path d="M240 110L240 150L277 150L277 190" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(277 190) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.40s" repeatCount="indefinite" path="M240 110L240 150L277 150L277 190"/></circle>
+<path d="M105 266L105 286L135 286L135 306" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(135 306) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M105 266L105 286L135 286L135 306"/></circle>
+<path d="M277 266L277 286L245 286L245 306" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(245 306) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.20s" repeatCount="indefinite" path="M277 266L277 286L245 286L245 306"/></circle>
+<path d="M520 110L520 150L485 150L485 190" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(485 190) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.60s" repeatCount="indefinite" path="M520 110L520 150L485 150L485 190"/></circle>
+<path d="M620 110L620 150L657 150L657 190" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(657 190) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.00s" repeatCount="indefinite" path="M620 110L620 150L657 150L657 190"/></circle>
+<path d="M485 266L485 286L515 286L515 306" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(515 306) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.40s" repeatCount="indefinite" path="M485 266L485 286L515 286L515 306"/></circle>
+<path d="M657 266L657 286L625 286L625 306" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(625 306) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.80s" repeatCount="indefinite" path="M657 266L657 286L625 286L625 306"/></circle>
+<text x="26" y="28" font-size="13.5" font-weight="700" fill="#f87171" text-anchor="start">Before: only products apart</text>
+<text x="406" y="28" font-size="13.5" font-weight="700" fill="#6ee7b7" text-anchor="start">Now: products and texts apart</text>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="90" y="44" width="200" height="66" rx="12" fill="#14181b"/>
+<rect x="90" y="44" width="200" height="66" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="96" y="54" width="4" height="46" rx="2" fill="#fb923c"/>
+</g>
+<text x="110" y="73" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">6,000 reviews</text>
+<text x="110" y="92" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">only 160 texts</text>
+<path transform="translate(259 54) scale(.85)" d="M5 2h10l4 4v16H5zM15 2v4h4M8 11h8M8 15h8M8 19h5" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="25" y="190" width="160" height="76" rx="12" fill="#14181b"/>
+<rect x="25" y="190" width="160" height="76" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="31" y="200" width="4" height="56" rx="2" fill="#f87171"/>
+</g>
+<text x="45" y="224" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Training</text>
+<text x="45" y="243" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">knows all 160 texts</text>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="197" y="190" width="160" height="76" rx="12" fill="#14181b"/>
+<rect x="197" y="190" width="160" height="76" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="203" y="200" width="4" height="56" rx="2" fill="#f87171"/>
+</g>
+<text x="217" y="224" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Test</text>
+<text x="217" y="243" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">the same 160 texts</text>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="80" y="306" width="220" height="62" rx="12" fill="#14181b"/>
+<rect x="80" y="306" width="220" height="62" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="86" y="316" width="4" height="42" rx="2" fill="#f87171"/>
+</g>
+<text x="100" y="333" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Measures memory</text>
+<text x="100" y="352" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">kappa 0.955</text>
+<path transform="translate(269 316) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="470" y="44" width="200" height="66" rx="12" fill="#14181b"/>
+<rect x="470" y="44" width="200" height="66" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="476" y="54" width="4" height="46" rx="2" fill="#fb923c"/>
+</g>
+<text x="490" y="73" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Reviews</text>
+<text x="490" y="92" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">invented or real</text>
+<path transform="translate(639 54) scale(.85)" d="M5 2h10l4 4v16H5zM15 2v4h4M8 11h8M8 15h8M8 19h5" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="405" y="190" width="160" height="76" rx="12" fill="#14181b"/>
+<rect x="405" y="190" width="160" height="76" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="411" y="200" width="4" height="56" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="425" y="215.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Training</text>
+<text x="425" y="234.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">no copy of a test</text>
+<text x="425" y="251.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">text</text>
+<g class="wave" style="animation-delay:3.15s">
+<rect x="577" y="190" width="160" height="76" rx="12" fill="#14181b"/>
+<rect x="577" y="190" width="160" height="76" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="583" y="200" width="4" height="56" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="597" y="215.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Test</text>
+<text x="597" y="234.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">keeps its natural</text>
+<text x="597" y="251.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">mix</text>
+<g class="wave" style="animation-delay:3.6s">
+<rect x="460" y="306" width="220" height="62" rx="12" fill="#14181b"/>
+<rect x="460" y="306" width="220" height="62" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="466" y="316" width="4" height="42" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="480" y="333" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Measures reading</text>
+<text x="480" y="352" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">with an interval</text>
+<path transform="translate(649 316) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="86.29" y="120" width="46.71" height="20" rx="6" fill="#0b0d0e"/>
+<text x="109.645" y="134.5" font-size="13" fill="#f2f4f3" text-anchor="middle">3 in 4</text>
+<rect x="247" y="120" width="46.71" height="20" rx="6" fill="#0b0d0e"/>
+<text x="270.355" y="134.5" font-size="13" fill="#f2f4f3" text-anchor="middle">1 in 4</text>
+<rect x="466.29" y="120" width="46.71" height="20" rx="6" fill="#0b0d0e"/>
+<text x="489.645" y="134.5" font-size="13" fill="#f2f4f3" text-anchor="middle">3 in 4</text>
+<rect x="627" y="120" width="46.71" height="20" rx="6" fill="#0b0d0e"/>
+<text x="650.355" y="134.5" font-size="13" fill="#f2f4f3" text-anchor="middle">1 in 4</text>
+</g>
+<line x1="20" y1="454" x2="740" y2="454" stroke="#2a3036"/>
+<text x="20" y="474" font-size="13" fill="#b9c3ca">Before and after. Left: the first version. Right: now. Both follow the reviews from top to bottom.</text>
+</svg>

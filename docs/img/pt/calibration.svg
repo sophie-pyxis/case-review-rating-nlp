@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 542" width="760" role="img" aria-labelledby="calibration-t calibration-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="calibration-t">Treinado com texto sintético, o modelo promete demais: distância de 0,20 contra 0,04</title>
+<desc id="calibration-d">Parcela prometida e observada de respostas certas</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="542" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Treinado com texto sintético, o modelo promete demais: distância de 0,20</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">contra 0,04</text>
+<g transform="translate(0 78)">
+<line x1="70" y1="340" x2="470" y2="340" stroke="#2a3036"/>
+<line x1="70" y1="265" x2="470" y2="265" stroke="#2a3036"/>
+<line x1="70" y1="190" x2="470" y2="190" stroke="#2a3036"/>
+<line x1="70" y1="115" x2="470" y2="115" stroke="#2a3036"/>
+<line x1="70" y1="40" x2="470" y2="40" stroke="#2a3036"/>
+<text x="62" y="344.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">0%</text>
+<text x="62" y="269.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">25%</text>
+<text x="62" y="194.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">50%</text>
+<text x="62" y="119.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">75%</text>
+<text x="62" y="44.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="end">100%</text>
+<text x="70" y="360" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">0%</text>
+<text x="170" y="360" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">25%</text>
+<text x="270" y="360" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">50%</text>
+<text x="370" y="360" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">75%</text>
+<text x="470" y="360" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">100%</text>
+<text x="270" y="382" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="middle">chance prometida de acertar</text>
+<text x="30" y="28" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">acertos de verdade</text>
+<path d="M70.0 340.0L470.0 40.0" fill="none" stroke="#a1a1aa" stroke-width="2.6" stroke-dasharray="6 5"/>
+<circle class="dot" r="4.2" fill="#a1a1aa" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M70.0 340.0L470.0 40.0"/></circle>
+<path d="M176.4 273.1L223.2 243.7L252.0 196.9L328.0 141.1L414.4 99.4" fill="none" stroke="#6ee7b7" stroke-width="2.6"/>
+<circle class="dot" r="4.2" fill="#6ee7b7" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M176.4 273.1L223.2 243.7L252.0 196.9L328.0 141.1L414.4 99.4"/></circle>
+<circle cx="176.4" cy="273.1" r="5" fill="#6ee7b7"/>
+<circle cx="223.2" cy="243.7" r="5" fill="#6ee7b7"/>
+<circle cx="252.0" cy="196.9" r="5" fill="#6ee7b7"/>
+<circle cx="328.0" cy="141.1" r="5" fill="#6ee7b7"/>
+<circle cx="414.4" cy="99.4" r="5" fill="#6ee7b7"/>
+<text x="495" y="110" font-size="14" font-weight="700" fill="#6ee7b7" text-anchor="start">treinado com texto real</text>
+<text x="495" y="130" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">distância média 0,041</text>
+<path d="M215.2 298.0L226.0 302.8L247.2 266.8L279.6 235.9L380.4 144.7" fill="none" stroke="#f87171" stroke-width="2.6"/>
+<circle class="dot" r="4.2" fill="#f87171" aria-hidden="true"><animateMotion dur="7.00s" begin="-0.00s" repeatCount="indefinite" path="M215.2 298.0L226.0 302.8L247.2 266.8L279.6 235.9L380.4 144.7"/></circle>
+<circle cx="215.2" cy="298.0" r="5" fill="#f87171"/>
+<circle cx="226.0" cy="302.8" r="5" fill="#f87171"/>
+<circle cx="247.2" cy="266.8" r="5" fill="#f87171"/>
+<circle cx="279.6" cy="235.9" r="5" fill="#f87171"/>
+<circle cx="380.4" cy="144.7" r="5" fill="#f87171"/>
+<text x="495" y="170" font-size="14" font-weight="700" fill="#f87171" text-anchor="start">treinado com texto sintético</text>
+<text x="495" y="190" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">distância média 0,198</text>
+</g>
+<line x1="20" y1="488" x2="740" y2="488" stroke="#2a3036"/>
+<text x="20" y="508" font-size="13" fill="#b9c3ca">Gráfico de resultados. Cada ponto é um quinto das avaliações. Na linha tracejada a promessa se cumpre; abaixo</text>
+<text x="20" y="526" font-size="13" fill="#b9c3ca">dela, o modelo tem certeza demais.</text>
+</svg>

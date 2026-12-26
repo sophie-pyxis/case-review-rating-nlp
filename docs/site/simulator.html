@@ -1,0 +1,47 @@
+<style>
+/* The simulator only; the shared style is in tools/page.css. */
+.sim textarea { width: 100%; min-height: 6.5rem; font: inherit; color: var(--ink); background: #0f1315; border: 1px solid #5a6b78; border-radius: .6rem; padding: .7rem .9rem; }
+.sim-examples { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; }
+.sim-examples button { font-size: .95rem; }
+.sim-examples [aria-pressed="true"] { border-color: var(--mint); color: var(--mint); }
+.sim-verdict { font-size: 1.9rem; font-weight: 700; color: #facc15; margin: 0; line-height: 1.3; }
+.sim-line { position: relative; height: 2.6rem; margin: 1.2rem 0 .7rem; border-bottom: 3px solid #5a6b78; }
+.sim-line i { position: absolute; bottom: -.55rem; width: 3px; height: 1.1rem; background: var(--sky); }
+.sim-line b { position: absolute; bottom: -.1rem; transform: translateX(-50%); color: #facc15; font-size: 1.5rem; transition: left .4s; }
+.still .sim-line b { transition: none; }
+#sim-chances { list-style: none; padding: 0; margin: 1rem 0; }
+#sim-chances li { display: grid; grid-template-columns: 2.4rem 1fr 3rem; gap: .6rem; align-items: center; color: var(--soft); }
+#sim-chances i { display: block; height: .8rem; min-width: 2px; border-radius: .3rem; background: #5a6b78; }
+#sim-chances .given { color: var(--ink); font-weight: 700; }
+#sim-chances .given i { background: #facc15; }
+#sim-words { list-style: none; padding: 0; margin: .5rem 0 0; display: flex; flex-wrap: wrap; gap: .45rem; }
+#sim-words li { border: 1px solid #5a6b78; border-radius: 1rem; padding: .1rem .7rem; font-size: .95rem; }
+#sim-words .up { border-color: var(--mint); color: var(--mint); }
+#sim-words .down { border-color: #f87171; color: #fca5a5; }
+#sim-words .unknown { border-style: dashed; color: var(--soft); }
+.sim-row { display: flex !important; gap: .6rem; align-items: flex-start; }
+.sim-row input { margin-top: .45rem; }
+</style>
+<p>Choose an example or write a review in Portuguese. The page runs the same word model as the Python code. It learned from synthetic reviews only, so many real words are unknown to it. That is part of the lesson.</p>
+<div class="sim-examples" id="sim-examples" role="group" aria-label="Examples"></div>
+<div class="panel sim">
+<div>
+<label for="sim-text">Review (in Portuguese)</label>
+<textarea id="sim-text" lang="pt-BR" spellcheck="false" maxlength="600"></textarea>
+<p id="sim-meaning" role="status" aria-live="polite"></p>
+<label for="sim-limit">Expected miss that you accept, in stars: <output id="sim-limit-value" for="sim-limit"></output>
+<input id="sim-limit" type="range" min="0" max="1.5" step="0.01"></label>
+<label class="sim-row"><input id="sim-leaked" type="checkbox"><span>Use the leaked model, which also learned from the products of the test</span></label>
+</div>
+<div>
+<p class="sim-verdict" id="sim-verdict" role="status" aria-live="polite"></p>
+<p id="sim-reason"></p>
+<div class="sim-line" id="sim-line" aria-hidden="true"></div>
+<small>The diamond is the sum of all the pushes. The four blue marks cut the line into one to five stars.</small>
+<ul id="sim-chances" aria-label="Chance of each star"></ul>
+<p>Words that push, strongest first:</p>
+<ul id="sim-words" aria-label="Pushes of the words"></ul>
+<p><small id="sim-other"></small></p>
+</div>
+</div>
+<script type="application/json" id="sim-models">MODELS_JSON</script>

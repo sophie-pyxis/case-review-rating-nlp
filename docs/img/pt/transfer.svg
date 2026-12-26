@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 326" width="760" role="img" aria-labelledby="transfer-t transfer-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="transfer-t">Treinado com texto sintético, o modelo de palavras erra 1,10 estrela em avaliações reais</title>
+<desc id="transfer-d">Barras do erro médio em avaliações reais</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="326" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Treinado com texto sintético, o modelo de palavras erra 1,10 estrela em</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">avaliações reais</text>
+<g transform="translate(0 78)">
+<text x="20" y="24" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Constante: sempre 4 estrelas</text>
+<rect class="breathe" x="235" y="8" width="415" height="22" rx="5" fill="#a1a1aa" fill-opacity="0.85"/>
+<text x="658" y="24" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">1,324</text>
+<text x="20" y="58" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Modelo de linguagem, sintético</text>
+<rect class="breathe" x="235" y="42" width="408.418" height="22" rx="5" fill="#f87171" fill-opacity="0.85"/>
+<text x="651.418" y="58" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">1,303</text>
+<text x="20" y="92" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Modelo de palavras, sintético</text>
+<rect class="breathe" x="235" y="76" width="343.535" height="22" rx="5" fill="#f87171" fill-opacity="0.85"/>
+<text x="586.535" y="92" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">1,096</text>
+<text x="20" y="126" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Modelo de palavras, real</text>
+<rect class="breathe" x="235" y="110" width="203.112" height="22" rx="5" fill="#6ee7b7" fill-opacity="0.85"/>
+<text x="446.112" y="126" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0,648</text>
+<text x="20" y="160" font-size="13.5" font-weight="400" fill="#b9c3ca" text-anchor="start">Modelo de linguagem, real</text>
+<rect class="breathe" x="235" y="144" width="198.724" height="22" rx="5" fill="#6ee7b7" fill-opacity="0.85"/>
+<text x="441.724" y="160" font-size="13.5" font-weight="700" fill="#f2f4f3" text-anchor="start">0,634</text>
+</g>
+<line x1="20" y1="272" x2="740" y2="272" stroke="#2a3036"/>
+<text x="20" y="292" font-size="13" fill="#b9c3ca">Gráfico de resultados. Todas as barras usam as mesmas 964 avaliações reais. Barra menor é melhor. A constante</text>
+<text x="20" y="310" font-size="13" fill="#b9c3ca">nunca lê o texto.</text>
+</svg>

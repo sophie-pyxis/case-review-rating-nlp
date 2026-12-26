@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 558" width="760" role="img" aria-labelledby="larger-t larger-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="larger-t">The language model takes 97 times longer and saves 0.015 stars, which is not proved</title>
+<desc id="larger-d">Questions before paying for a larger model</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="558" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">The language model takes 97 times longer and saves 0.015 stars, which is not</text>
+<text x="20" y="58" font-size="18" font-weight="700" fill="#f2f4f3">proved</text>
+<g transform="translate(0 78)">
+<path d="M360 45L470 45" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(470 45) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.00s" repeatCount="indefinite" path="M360 45L470 45"/></circle>
+<path d="M195 80L195 130" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(195 130) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.40s" repeatCount="indefinite" path="M195 80L195 130"/></circle>
+<path d="M360 165L470 165" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(470 165) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-0.80s" repeatCount="indefinite" path="M360 165L470 165"/></circle>
+<path d="M195 200L195 250" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(195 250) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.20s" repeatCount="indefinite" path="M195 200L195 250"/></circle>
+<path d="M360 285L470 285" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(470 285) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-1.60s" repeatCount="indefinite" path="M360 285L470 285"/></circle>
+<path d="M195 320L195 366" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(195 366) rotate(90)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="1.80s" begin="-2.00s" repeatCount="indefinite" path="M195 320L195 366"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="30" y="10" width="330" height="70" rx="12" fill="#14181b"/>
+<rect x="30" y="10" width="330" height="70" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="36" y="20" width="4" height="50" rx="2" fill="#bef264"/>
+</g>
+<text x="50" y="41" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Do you have 200 real labels?</text>
+<text x="50" y="60" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">invented text does not count</text>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="470" y="10" width="260" height="70" rx="12" fill="#14181b"/>
+<rect x="470" y="10" width="260" height="70" rx="12" fill="#fb923c" fill-opacity="0.13" stroke="#fb923c" stroke-width="1.4"/>
+<rect x="476" y="20" width="4" height="50" rx="2" fill="#fb923c"/>
+</g>
+<text x="490" y="41" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Label real reviews</text>
+<text x="490" y="60" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">the best return of all</text>
+<path transform="translate(699 20) scale(.85)" d="M12 4a4 4 0 1 0 .01 0M4 21c0-5 4-7 8-7s8 2 8 7" fill="none" stroke="#fb923c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="30" y="130" width="330" height="70" rx="12" fill="#14181b"/>
+<rect x="30" y="130" width="330" height="70" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="36" y="140" width="4" height="50" rx="2" fill="#bef264"/>
+</g>
+<text x="50" y="151.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Is the word model better than the</text>
+<text x="50" y="170.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">constant?</text>
+<text x="50" y="189.5" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">on new products, with an interval</text>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="470" y="130" width="260" height="70" rx="12" fill="#14181b"/>
+<rect x="470" y="130" width="260" height="70" rx="12" fill="#f87171" fill-opacity="0.13" stroke="#f87171" stroke-width="1.4"/>
+<rect x="476" y="140" width="4" height="50" rx="2" fill="#f87171"/>
+</g>
+<text x="490" y="161" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Check labels and split</text>
+<text x="490" y="180" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">no model will repair them</text>
+<path transform="translate(699 140) scale(.85)" d="M12 3l10 18H2zM12 10v5M12 18h.01" fill="none" stroke="#f87171" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:2.25s">
+<rect x="30" y="250" width="330" height="70" rx="12" fill="#14181b"/>
+<rect x="30" y="250" width="330" height="70" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="36" y="260" width="4" height="50" rx="2" fill="#bef264"/>
+</g>
+<text x="50" y="281" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Is the gain of a larger one proved?</text>
+<text x="50" y="300" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">interval above zero</text>
+<g class="wave" style="animation-delay:2.7s">
+<rect x="470" y="250" width="260" height="70" rx="12" fill="#14181b"/>
+<rect x="470" y="250" width="260" height="70" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="2.6"/>
+<rect x="476" y="260" width="4" height="50" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="490" y="281" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Keep the word model</text>
+<text x="490" y="300" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">this case, today</text>
+<path transform="translate(699 260) scale(.85)" d="M4 13l5 5L20 6" fill="none" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="wave" style="animation-delay:3.15s">
+<rect x="30" y="366" width="330" height="58" rx="12" fill="#14181b"/>
+<rect x="30" y="366" width="330" height="58" rx="12" fill="#facc15" fill-opacity="0.13" stroke="#facc15" stroke-width="1.4"/>
+<rect x="36" y="376" width="4" height="38" rx="2" fill="#facc15"/>
+</g>
+<text x="50" y="391" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Pay for the larger model</text>
+<text x="50" y="410" font-size="13" font-weight="400" fill="#b9c3ca" text-anchor="start">and measure the cost again</text>
+<rect x="401.59" y="20" width="26.82" height="20" rx="6" fill="#0b0d0e"/>
+<text x="415" y="34.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no</text>
+<rect x="202" y="95" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="219.115" y="109.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes</text>
+<rect x="401.59" y="140" width="26.82" height="20" rx="6" fill="#0b0d0e"/>
+<text x="415" y="154.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no</text>
+<rect x="202" y="215" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="219.115" y="229.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes</text>
+<rect x="401.59" y="260" width="26.82" height="20" rx="6" fill="#0b0d0e"/>
+<text x="415" y="274.5" font-size="13" fill="#f2f4f3" text-anchor="middle">no</text>
+<rect x="202" y="333" width="34.23" height="20" rx="6" fill="#0b0d0e"/>
+<text x="219.115" y="347.5" font-size="13" fill="#f2f4f3" text-anchor="middle">yes</text>
+</g>
+<line x1="20" y1="522" x2="740" y2="522" stroke="#2a3036"/>
+<text x="20" y="542" font-size="13" fill="#b9c3ca">Decision. Start at the top and follow the answers. 95% interval of the gain: -0.037 to 0.062 stars.</text>
+</svg>

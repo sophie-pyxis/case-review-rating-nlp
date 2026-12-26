@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 534" width="760" role="img" aria-labelledby="rating-t rating-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="rating-t">Uma resposta leva 0,033 ms, e os motivos são a própria soma</title>
+<desc id="rating-d">Chamadas entre pessoa, comando, modelo e regra</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="534" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">Uma resposta leva 0,033 ms, e os motivos são a própria soma</text>
+<g transform="translate(0 54)">
+<line x1="95" y1="46" x2="95" y2="406" stroke="#f472b6" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="285" y1="46" x2="285" y2="406" stroke="#c084fc" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="475" y1="46" x2="475" y2="406" stroke="#6ee7b7" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<line x1="665" y1="46" x2="665" y2="406" stroke="#bef264" stroke-opacity=".45" stroke-dasharray="3 5"/>
+<path d="M95 98L285 98" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(285 98) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-0.00s" repeatCount="indefinite" path="M95 98L285 98"/></circle>
+<path d="M285 144L475 144" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(475 144) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-0.40s" repeatCount="indefinite" path="M285 144L475 144"/></circle>
+<path d="M475 236L285 236" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(285 236) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-0.80s" repeatCount="indefinite" path="M475 236L285 236"/></circle>
+<path d="M285 282L665 282" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(665 282) rotate(0)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="5.43s" begin="-1.20s" repeatCount="indefinite" path="M285 282L665 282"/></circle>
+<path d="M665 328L285 328" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(285 328) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="5.43s" begin="-1.60s" repeatCount="indefinite" path="M665 328L285 328"/></circle>
+<path d="M285 374L95 374" fill="none" stroke="#a9bdd3" stroke-width="1.9" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<path d="M0 0L-10 -5L-10 5z" transform="translate(95 374) rotate(180)" fill="#a9bdd3"/>
+<circle class="dot" r="4.2" fill="#a9bdd3" aria-hidden="true"><animateMotion dur="2.71s" begin="-2.00s" repeatCount="indefinite" path="M285 374L95 374"/></circle>
+<g class="wave" style="animation-delay:0.45s">
+<rect x="10" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="10" y="0" width="170" height="46" rx="12" fill="#f472b6" fill-opacity="0.13" stroke="#f472b6" stroke-width="1.4"/>
+<rect x="16" y="10" width="4" height="26" rx="2" fill="#f472b6"/>
+</g>
+<text x="30" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Você</text>
+<g class="wave" style="animation-delay:0.9s">
+<rect x="200" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="200" y="0" width="170" height="46" rx="12" fill="#c084fc" fill-opacity="0.13" stroke="#c084fc" stroke-width="1.4"/>
+<rect x="206" y="10" width="4" height="26" rx="2" fill="#c084fc"/>
+</g>
+<text x="220" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">app.py</text>
+<g class="wave" style="animation-delay:1.35s">
+<rect x="390" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="390" y="0" width="170" height="46" rx="12" fill="#6ee7b7" fill-opacity="0.13" stroke="#6ee7b7" stroke-width="1.4"/>
+<rect x="396" y="10" width="4" height="26" rx="2" fill="#6ee7b7"/>
+</g>
+<text x="410" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Modelo</text>
+<g class="wave" style="animation-delay:1.8s">
+<rect x="580" y="0" width="170" height="46" rx="12" fill="#14181b"/>
+<rect x="580" y="0" width="170" height="46" rx="12" fill="#bef264" fill-opacity="0.13" stroke="#bef264" stroke-width="1.4"/>
+<rect x="586" y="10" width="4" height="26" rx="2" fill="#bef264"/>
+</g>
+<text x="600" y="27.5" font-size="15" font-weight="700" fill="#f2f4f3" text-anchor="start">Regra da dúvida</text>
+<rect class="breathe" x="339.095" y="170" width="271.81" height="28" rx="8" fill="#14181b" stroke="#6ee7b7"/>
+<text x="475" y="188.5" font-size="13" font-weight="400" fill="#f2f4f3" text-anchor="middle">soma as forças das palavras conhecidas</text>
+<rect x="139.345" y="73" width="101.31" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="87.5" font-size="13" fill="#f2f4f3" text-anchor="middle">uma avaliação</text>
+<rect x="343.45" y="119" width="73.1" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="133.5" font-size="13" fill="#f2f4f3" text-anchor="middle">só o texto</text>
+<rect x="313.355" y="211" width="133.29" height="20" rx="6" fill="#0b0d0e"/>
+<text x="380" y="225.5" font-size="13" fill="#f2f4f3" text-anchor="middle">estrelas, 5 chances</text>
+<rect x="396.785" y="257" width="156.43" height="20" rx="6" fill="#0b0d0e"/>
+<text x="475" y="271.5" font-size="13" fill="#f2f4f3" text-anchor="middle">erro esperado, palavras</text>
+<rect x="398.865" y="303" width="152.27" height="20" rx="6" fill="#0b0d0e"/>
+<text x="475" y="317.5" font-size="13" fill="#f2f4f3" text-anchor="middle">responder ou perguntar</text>
+<rect x="131.025" y="349" width="117.95" height="20" rx="6" fill="#0b0d0e"/>
+<text x="190" y="363.5" font-size="13" fill="#f2f4f3" text-anchor="middle">estrelas, motivos</text>
+</g>
+<line x1="20" y1="480" x2="740" y2="480" stroke="#2a3036"/>
+<text x="20" y="500" font-size="13" fill="#b9c3ca">Sequência. Leia de cima para baixo. Linhas tracejadas são respostas. Tempo mediano em um Apple M4, 26 de</text>
+<text x="20" y="518" font-size="13" fill="#b9c3ca">dezembro de 2026.</text>
+</svg>

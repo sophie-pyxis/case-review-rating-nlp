@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 558" width="760" role="img" aria-labelledby="ladder-t ladder-d" font-family="Inter,'Segoe UI',Helvetica,Arial,sans-serif">
+<title id="ladder-t">O mesmo modelo cai de 1,00 para 0,80 quando o texto sintético fica realista</title>
+<desc id="ladder-d">Barras de kappa para oito níveis de realismo</desc>
+<style>
+.wave{animation:wave 7s ease-in-out infinite}@keyframes wave{0%,30%,100%{opacity:1}15%{opacity:.62}}
+.breathe{animation:breathe 3.6s ease-in-out infinite}@keyframes breathe{50%{opacity:.72}}
+.float{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translateY(-6px)}}
+.twinkle{animation:twinkle 4s ease-in-out infinite}@keyframes twinkle{50%{opacity:.25}}
+.still .wave,.still .breathe,.still .float,.still .twinkle{animation:none}.still .dot{display:none}
+@media (prefers-reduced-motion:reduce){.wave,.breathe,.float,.twinkle{animation:none}.dot{display:none}}
+</style>
+<rect width="760" height="558" rx="18" fill="#0b0d0e"/>
+<text x="20" y="34" font-size="18" font-weight="700" fill="#f2f4f3">O mesmo modelo cai de 1,00 para 0,80 quando o texto sintético fica realista</text>
+<g transform="translate(0 54)">
+<text x="20" y="14" font-size="13.5" font-weight="700" fill="#c084fc" text-anchor="start">Violeta: modelo de palavras</text>
+<text x="260" y="14" font-size="13.5" font-weight="700" fill="#f472b6" text-anchor="start">Rosa: uma segunda pessoa lê o mesmo texto</text>
+<text x="20" y="56" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">20 frases fixas</text>
+<rect class="breathe" x="205" y="32" width="460" height="17" rx="4" fill="#c084fc" fill-opacity=".85"/>
+<text x="673" y="45.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">1,000</text>
+<rect class="breathe" x="205" y="52" width="460" height="17" rx="4" fill="#f472b6" fill-opacity=".85"/>
+<text x="673" y="65.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">1,000</text>
+<text x="20" y="106" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">+ gramática</text>
+<rect class="breathe" x="205" y="82" width="457.7" height="17" rx="4" fill="#c084fc" fill-opacity=".85"/>
+<text x="670.7" y="95.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">0,995</text>
+<rect class="breathe" x="205" y="102" width="460" height="17" rx="4" fill="#f472b6" fill-opacity=".85"/>
+<text x="673" y="115.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">1,000</text>
+<text x="20" y="156" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">+ opiniões mistas</text>
+<rect class="breathe" x="205" y="132" width="455.86" height="17" rx="4" fill="#c084fc" fill-opacity=".85"/>
+<text x="668.86" y="145.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">0,991</text>
+<rect class="breathe" x="205" y="152" width="460" height="17" rx="4" fill="#f472b6" fill-opacity=".85"/>
+<text x="673" y="165.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">1,000</text>
+<text x="20" y="206" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">+ negação</text>
+<rect class="breathe" x="205" y="182" width="449.42" height="17" rx="4" fill="#c084fc" fill-opacity=".85"/>
+<text x="662.42" y="195.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">0,977</text>
+<rect class="breathe" x="205" y="202" width="460" height="17" rx="4" fill="#f472b6" fill-opacity=".85"/>
+<text x="673" y="215.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">1,000</text>
+<text x="20" y="256" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">+ ironia</text>
+<rect class="breathe" x="205" y="232" width="449.42" height="17" rx="4" fill="#c084fc" fill-opacity=".85"/>
+<text x="662.42" y="245.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">0,977</text>
+<rect class="breathe" x="205" y="252" width="460" height="17" rx="4" fill="#f472b6" fill-opacity=".85"/>
+<text x="673" y="265.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">1,000</text>
+<text x="20" y="306" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">+ erros de digitação</text>
+<rect class="breathe" x="205" y="282" width="443.9" height="17" rx="4" fill="#c084fc" fill-opacity=".85"/>
+<text x="656.9" y="295.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">0,965</text>
+<rect class="breathe" x="205" y="302" width="460" height="17" rx="4" fill="#f472b6" fill-opacity=".85"/>
+<text x="673" y="315.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">1,000</text>
+<text x="20" y="356" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">+ leitores discordam</text>
+<rect class="breathe" x="205" y="332" width="406.64" height="17" rx="4" fill="#c084fc" fill-opacity=".85"/>
+<text x="619.64" y="345.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">0,884</text>
+<rect class="breathe" x="205" y="352" width="412.62" height="17" rx="4" fill="#f472b6" fill-opacity=".85"/>
+<text x="625.62" y="365.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">0,897</text>
+<text x="20" y="406" font-size="13.5" font-weight="400" fill="#f2f4f3" text-anchor="start">+ palavras novas</text>
+<rect class="breathe" x="205" y="382" width="369.38" height="17" rx="4" fill="#c084fc" fill-opacity=".85"/>
+<text x="582.38" y="395.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">0,803</text>
+<rect class="breathe" x="205" y="402" width="411.24" height="17" rx="4" fill="#f472b6" fill-opacity=".85"/>
+<text x="624.24" y="415.5" font-size="13" font-weight="700" fill="#f2f4f3" text-anchor="start">0,894</text>
+</g>
+<line x1="20" y1="504" x2="740" y2="504" stroke="#2a3036"/>
+<text x="20" y="524" font-size="13" fill="#b9c3ca">Gráfico de resultados. Cada linha soma uma dificuldade à linha de cima. Barra maior: mais concordância com as</text>
+<text x="20" y="542" font-size="13" fill="#b9c3ca">estrelas (kappa).</text>
+</svg>
