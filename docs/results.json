@@ -1,0 +1,813 @@
+{
+ "ladder": [
+  {
+   "level": "phrases",
+   "copied": 1.0,
+   "known": 1.0,
+   "constant": {
+    "reviews": 1690,
+    "products": 274,
+    "mae": 1.41,
+    "mae_low": 1.323,
+    "mae_high": 1.523,
+    "kappa": 0.0,
+    "kappa_low": 0.0,
+    "kappa_high": 0.0
+   },
+   "words": {
+    "reviews": 1690,
+    "products": 274,
+    "mae": 0.0,
+    "mae_low": 0.0,
+    "mae_high": 0.0,
+    "kappa": 1.0,
+    "kappa_low": 1.0,
+    "kappa_high": 1.0
+   },
+   "second_reader": {
+    "reviews": 1690,
+    "products": 274,
+    "mae": 0.0,
+    "mae_low": 0.0,
+    "mae_high": 0.0,
+    "kappa": 1.0,
+    "kappa_low": 1.0,
+    "kappa_high": 1.0
+   }
+  },
+  {
+   "level": "grammar",
+   "copied": 0.0,
+   "known": 0.971,
+   "constant": {
+    "reviews": 1653,
+    "products": 254,
+    "mae": 1.363,
+    "mae_low": 1.262,
+    "mae_high": 1.49,
+    "kappa": 0.0,
+    "kappa_low": 0.0,
+    "kappa_high": 0.0
+   },
+   "words": {
+    "reviews": 1653,
+    "products": 254,
+    "mae": 0.025,
+    "mae_low": 0.018,
+    "mae_high": 0.032,
+    "kappa": 0.995,
+    "kappa_low": 0.994,
+    "kappa_high": 0.996
+   },
+   "second_reader": {
+    "reviews": 1653,
+    "products": 254,
+    "mae": 0.0,
+    "mae_low": 0.0,
+    "mae_high": 0.0,
+    "kappa": 1.0,
+    "kappa_low": 1.0,
+    "kappa_high": 1.0
+   }
+  },
+  {
+   "level": "mixed",
+   "copied": 0.0,
+   "known": 0.976,
+   "constant": {
+    "reviews": 1735,
+    "products": 278,
+    "mae": 1.412,
+    "mae_low": 1.32,
+    "mae_high": 1.541,
+    "kappa": 0.0,
+    "kappa_low": 0.0,
+    "kappa_high": 0.0
+   },
+   "words": {
+    "reviews": 1735,
+    "products": 278,
+    "mae": 0.047,
+    "mae_low": 0.036,
+    "mae_high": 0.056,
+    "kappa": 0.991,
+    "kappa_low": 0.989,
+    "kappa_high": 0.993
+   },
+   "second_reader": {
+    "reviews": 1735,
+    "products": 278,
+    "mae": 0.0,
+    "mae_low": 0.0,
+    "mae_high": 0.0,
+    "kappa": 1.0,
+    "kappa_low": 1.0,
+    "kappa_high": 1.0
+   }
+  },
+  {
+   "level": "negation",
+   "copied": 0.0,
+   "known": 0.977,
+   "constant": {
+    "reviews": 1699,
+    "products": 267,
+    "mae": 1.434,
+    "mae_low": 1.332,
+    "mae_high": 1.554,
+    "kappa": 0.0,
+    "kappa_low": 0.0,
+    "kappa_high": 0.0
+   },
+   "words": {
+    "reviews": 1699,
+    "products": 267,
+    "mae": 0.096,
+    "mae_low": 0.08,
+    "mae_high": 0.117,
+    "kappa": 0.977,
+    "kappa_low": 0.971,
+    "kappa_high": 0.981
+   },
+   "second_reader": {
+    "reviews": 1699,
+    "products": 267,
+    "mae": 0.0,
+    "mae_low": 0.0,
+    "mae_high": 0.0,
+    "kappa": 1.0,
+    "kappa_low": 1.0,
+    "kappa_high": 1.0
+   }
+  },
+  {
+   "level": "irony",
+   "copied": 0.0,
+   "known": 0.979,
+   "constant": {
+    "reviews": 1689,
+    "products": 263,
+    "mae": 1.338,
+    "mae_low": 1.233,
+    "mae_high": 1.435,
+    "kappa": 0.0,
+    "kappa_low": 0.0,
+    "kappa_high": 0.0
+   },
+   "words": {
+    "reviews": 1689,
+    "products": 263,
+    "mae": 0.09,
+    "mae_low": 0.07,
+    "mae_high": 0.116,
+    "kappa": 0.977,
+    "kappa_low": 0.969,
+    "kappa_high": 0.982
+   },
+   "second_reader": {
+    "reviews": 1689,
+    "products": 263,
+    "mae": 0.0,
+    "mae_low": 0.0,
+    "mae_high": 0.0,
+    "kappa": 1.0,
+    "kappa_low": 1.0,
+    "kappa_high": 1.0
+   }
+  },
+  {
+   "level": "spelling",
+   "copied": 0.0,
+   "known": 0.959,
+   "constant": {
+    "reviews": 1692,
+    "products": 262,
+    "mae": 1.389,
+    "mae_low": 1.292,
+    "mae_high": 1.519,
+    "kappa": 0.0,
+    "kappa_low": 0.0,
+    "kappa_high": 0.0
+   },
+   "words": {
+    "reviews": 1692,
+    "products": 262,
+    "mae": 0.133,
+    "mae_low": 0.113,
+    "mae_high": 0.153,
+    "kappa": 0.965,
+    "kappa_low": 0.958,
+    "kappa_high": 0.972
+   },
+   "second_reader": {
+    "reviews": 1692,
+    "products": 262,
+    "mae": 0.0,
+    "mae_low": 0.0,
+    "mae_high": 0.0,
+    "kappa": 1.0,
+    "kappa_low": 1.0,
+    "kappa_high": 1.0
+   }
+  },
+  {
+   "level": "readers",
+   "copied": 0.0,
+   "known": 0.961,
+   "constant": {
+    "reviews": 1710,
+    "products": 272,
+    "mae": 1.367,
+    "mae_low": 1.282,
+    "mae_high": 1.474,
+    "kappa": 0.0,
+    "kappa_low": 0.0,
+    "kappa_high": 0.0
+   },
+   "words": {
+    "reviews": 1710,
+    "products": 272,
+    "mae": 0.421,
+    "mae_low": 0.39,
+    "mae_high": 0.463,
+    "kappa": 0.884,
+    "kappa_low": 0.869,
+    "kappa_high": 0.896
+   },
+   "second_reader": {
+    "reviews": 1710,
+    "products": 272,
+    "mae": 0.406,
+    "mae_low": 0.379,
+    "mae_high": 0.442,
+    "kappa": 0.897,
+    "kappa_low": 0.886,
+    "kappa_high": 0.908
+   }
+  },
+  {
+   "level": "new_words",
+   "copied": 0.0,
+   "known": 0.87,
+   "constant": {
+    "reviews": 1682,
+    "products": 263,
+    "mae": 1.375,
+    "mae_low": 1.289,
+    "mae_high": 1.471,
+    "kappa": 0.0,
+    "kappa_low": 0.0,
+    "kappa_high": 0.0
+   },
+   "words": {
+    "reviews": 1682,
+    "products": 263,
+    "mae": 0.575,
+    "mae_low": 0.535,
+    "mae_high": 0.611,
+    "kappa": 0.803,
+    "kappa_low": 0.785,
+    "kappa_high": 0.827
+   },
+   "second_reader": {
+    "reviews": 1682,
+    "products": 263,
+    "mae": 0.406,
+    "mae_low": 0.381,
+    "mae_high": 0.431,
+    "kappa": 0.894,
+    "kappa_low": 0.882,
+    "kappa_high": 0.906
+   }
+  }
+ ],
+ "transfer": {
+  "constant": {
+   "reviews": 964,
+   "products": 455,
+   "mae": 1.324,
+   "mae_low": 1.23,
+   "mae_high": 1.425,
+   "kappa": 0.0,
+   "kappa_low": 0.0,
+   "kappa_high": 0.0
+  },
+  "synthetic_on_synthetic": {
+   "reviews": 1682,
+   "products": 263,
+   "mae": 0.575,
+   "mae_low": 0.535,
+   "mae_high": 0.611,
+   "kappa": 0.803,
+   "kappa_low": 0.785,
+   "kappa_high": 0.827,
+   "calibration": {
+    "points": [
+     [
+      0.374,
+      0.252
+     ],
+     [
+      0.44,
+      0.362
+     ],
+     [
+      0.53,
+      0.568
+     ],
+     [
+      0.744,
+      0.798
+     ],
+     [
+      0.938,
+      0.836
+     ]
+    ],
+    "gap": 0.079
+   },
+   "abstention": {
+    "limit": 0.6821,
+    "answered": 0.717,
+    "mae_answered": 0.422,
+    "mae_left": 0.962
+   },
+   "known": 0.87
+  },
+  "synthetic_on_real": {
+   "reviews": 964,
+   "products": 455,
+   "mae": 1.096,
+   "mae_low": 1.034,
+   "mae_high": 1.159,
+   "kappa": 0.48,
+   "kappa_low": 0.428,
+   "kappa_high": 0.527,
+   "calibration": {
+    "points": [
+     [
+      0.363,
+      0.14
+     ],
+     [
+      0.39,
+      0.124
+     ],
+     [
+      0.443,
+      0.244
+     ],
+     [
+      0.524,
+      0.347
+     ],
+     [
+      0.776,
+      0.651
+     ]
+    ],
+    "gap": 0.198
+   },
+   "abstention": {
+    "limit": 0.6821,
+    "answered": 0.547,
+    "mae_answered": 0.882,
+    "mae_left": 1.355
+   },
+   "known": 0.552
+  },
+  "real_on_real": {
+   "reviews": 964,
+   "products": 455,
+   "mae": 0.648,
+   "mae_low": 0.6,
+   "mae_high": 0.701,
+   "kappa": 0.781,
+   "kappa_low": 0.751,
+   "kappa_high": 0.81,
+   "calibration": {
+    "points": [
+     [
+      0.266,
+      0.223
+     ],
+     [
+      0.383,
+      0.321
+     ],
+     [
+      0.455,
+      0.477
+     ],
+     [
+      0.645,
+      0.663
+     ],
+     [
+      0.861,
+      0.802
+     ]
+    ],
+    "gap": 0.041
+   },
+   "abstention": {
+    "limit": 0.8898,
+    "answered": 0.746,
+    "mae_answered": 0.505,
+    "mae_left": 1.069
+   },
+   "known": 0.904
+  }
+ },
+ "labels": [
+  {
+   "labels": 100,
+   "reviews": 964,
+   "products": 455,
+   "mae": 1.05,
+   "mae_low": 0.983,
+   "mae_high": 1.122,
+   "kappa": 0.479,
+   "kappa_low": 0.428,
+   "kappa_high": 0.523
+  },
+  {
+   "labels": 200,
+   "reviews": 964,
+   "products": 455,
+   "mae": 0.978,
+   "mae_low": 0.914,
+   "mae_high": 1.041,
+   "kappa": 0.567,
+   "kappa_low": 0.522,
+   "kappa_high": 0.605
+  },
+  {
+   "labels": 300,
+   "reviews": 964,
+   "products": 455,
+   "mae": 0.887,
+   "mae_low": 0.828,
+   "mae_high": 0.958,
+   "kappa": 0.639,
+   "kappa_low": 0.595,
+   "kappa_high": 0.679
+  },
+  {
+   "labels": 500,
+   "reviews": 964,
+   "products": 455,
+   "mae": 0.804,
+   "mae_low": 0.746,
+   "mae_high": 0.857,
+   "kappa": 0.695,
+   "kappa_low": 0.658,
+   "kappa_high": 0.73
+  },
+  {
+   "labels": 1000,
+   "reviews": 964,
+   "products": 455,
+   "mae": 0.738,
+   "mae_low": 0.679,
+   "mae_high": 0.798,
+   "kappa": 0.728,
+   "kappa_low": 0.685,
+   "kappa_high": 0.763
+  },
+  {
+   "labels": 2000,
+   "reviews": 964,
+   "products": 455,
+   "mae": 0.657,
+   "mae_low": 0.607,
+   "mae_high": 0.713,
+   "kappa": 0.767,
+   "kappa_low": 0.735,
+   "kappa_high": 0.794
+  },
+  {
+   "labels": 3052,
+   "reviews": 964,
+   "products": 455,
+   "mae": 0.648,
+   "mae_low": 0.6,
+   "mae_high": 0.701,
+   "kappa": 0.781,
+   "kappa_low": 0.751,
+   "kappa_high": 0.81
+  }
+ ],
+ "leaks": {
+  "synthetic": {
+   "honest": {
+    "reviews": 1682,
+    "products": 263,
+    "mae": 0.575,
+    "mae_low": 0.535,
+    "mae_high": 0.611,
+    "kappa": 0.803,
+    "kappa_low": 0.785,
+    "kappa_high": 0.827
+   },
+   "random_split": {
+    "reviews": 1509,
+    "products": 531,
+    "mae": 0.408,
+    "mae_low": 0.378,
+    "mae_high": 0.439,
+    "kappa": 0.884,
+    "kappa_low": 0.87,
+    "kappa_high": 0.896
+   },
+   "recommends_field": {
+    "reviews": 1682,
+    "products": 263,
+    "mae": 0.389,
+    "mae_low": 0.354,
+    "mae_high": 0.418,
+    "kappa": 0.904,
+    "kappa_low": 0.894,
+    "kappa_high": 0.918
+   }
+  },
+  "public": {
+   "honest": {
+    "reviews": 964,
+    "products": 455,
+    "mae": 0.648,
+    "mae_low": 0.6,
+    "mae_high": 0.701,
+    "kappa": 0.781,
+    "kappa_low": 0.751,
+    "kappa_high": 0.81
+   },
+   "random_split": {
+    "reviews": 1041,
+    "products": 668,
+    "mae": 0.644,
+    "mae_low": 0.596,
+    "mae_high": 0.687,
+    "kappa": 0.791,
+    "kappa_low": 0.766,
+    "kappa_high": 0.816
+   },
+   "recommends_field": {
+    "reviews": 964,
+    "products": 455,
+    "mae": 0.532,
+    "mae_low": 0.488,
+    "mae_high": 0.579,
+    "kappa": 0.852,
+    "kappa_low": 0.831,
+    "kappa_high": 0.872
+   }
+  }
+ },
+ "groups": {
+  "synthetic": [
+   {
+    "group": "up to 10 words",
+    "reviews": 699,
+    "products": 181,
+    "mae": 0.585,
+    "mae_low": 0.528,
+    "mae_high": 0.64,
+    "kappa": 0.791,
+    "kappa_low": 0.761,
+    "kappa_high": 0.824,
+    "constant_mae": 1.313
+   },
+   {
+    "group": "11 to 30 words",
+    "reviews": 983,
+    "products": 204,
+    "mae": 0.568,
+    "mae_low": 0.52,
+    "mae_high": 0.618,
+    "kappa": 0.811,
+    "kappa_low": 0.786,
+    "kappa_high": 0.837,
+    "constant_mae": 1.419
+   },
+   {
+    "group": "with a negation word",
+    "reviews": 1063,
+    "products": 218,
+    "mae": 0.497,
+    "mae_low": 0.454,
+    "mae_high": 0.55,
+    "kappa": 0.833,
+    "kappa_low": 0.807,
+    "kappa_high": 0.855,
+    "constant_mae": 1.263
+   },
+   {
+    "group": "no negation word",
+    "reviews": 619,
+    "products": 167,
+    "mae": 0.709,
+    "mae_low": 0.632,
+    "mae_high": 0.765,
+    "kappa": 0.743,
+    "kappa_low": 0.706,
+    "kappa_high": 0.788,
+    "constant_mae": 1.567
+   },
+   {
+    "group": "internet spelling",
+    "reviews": 433,
+    "products": 138,
+    "mae": 0.57,
+    "mae_low": 0.506,
+    "mae_high": 0.632,
+    "kappa": 0.808,
+    "kappa_low": 0.773,
+    "kappa_high": 0.847,
+    "constant_mae": 1.36
+   },
+   {
+    "group": "standard spelling",
+    "reviews": 1249,
+    "products": 232,
+    "mae": 0.576,
+    "mae_low": 0.528,
+    "mae_high": 0.624,
+    "kappa": 0.801,
+    "kappa_low": 0.778,
+    "kappa_high": 0.825,
+    "constant_mae": 1.38
+   },
+   {
+    "group": "rare product (1 or 2 reviews)",
+    "reviews": 225,
+    "products": 160,
+    "mae": 0.56,
+    "mae_low": 0.463,
+    "mae_high": 0.656,
+    "kappa": 0.814,
+    "kappa_low": 0.76,
+    "kappa_high": 0.863,
+    "constant_mae": 1.431
+   },
+   {
+    "group": "popular product (10 or more)",
+    "reviews": 1177,
+    "products": 37,
+    "mae": 0.576,
+    "mae_low": 0.53,
+    "mae_high": 0.626,
+    "kappa": 0.8,
+    "kappa_low": 0.776,
+    "kappa_high": 0.827,
+    "constant_mae": 1.374
+   },
+   {
+    "group": "irony",
+    "reviews": 169,
+    "products": 78,
+    "mae": 0.331,
+    "mae_low": 0.267,
+    "mae_high": 0.424,
+    "kappa": 0.586,
+    "kappa_low": 0.422,
+    "kappa_high": 0.677,
+    "constant_mae": 2.645
+   },
+   {
+    "group": "mixed opinions",
+    "reviews": 740,
+    "products": 182,
+    "mae": 0.65,
+    "mae_low": 0.599,
+    "mae_high": 0.716,
+    "kappa": 0.765,
+    "kappa_low": 0.729,
+    "kappa_high": 0.796,
+    "constant_mae": 1.369
+   },
+   {
+    "group": "regional words",
+    "reviews": 241,
+    "products": 85,
+    "mae": 0.448,
+    "mae_low": 0.371,
+    "mae_high": 0.542,
+    "kappa": 0.87,
+    "kappa_low": 0.82,
+    "kappa_high": 0.904,
+    "constant_mae": 1.411
+   }
+  ],
+  "public": [
+   {
+    "group": "up to 10 words",
+    "reviews": 213,
+    "products": 136,
+    "mae": 0.601,
+    "mae_low": 0.507,
+    "mae_high": 0.699,
+    "kappa": 0.675,
+    "kappa_low": 0.561,
+    "kappa_high": 0.759,
+    "constant_mae": 0.906
+   },
+   {
+    "group": "11 to 30 words",
+    "reviews": 556,
+    "products": 311,
+    "mae": 0.619,
+    "mae_low": 0.561,
+    "mae_high": 0.682,
+    "kappa": 0.795,
+    "kappa_low": 0.758,
+    "kappa_high": 0.824,
+    "constant_mae": 1.34
+   },
+   {
+    "group": "more than 30 words",
+    "reviews": 195,
+    "products": 121,
+    "mae": 0.785,
+    "mae_low": 0.682,
+    "mae_high": 0.898,
+    "kappa": 0.703,
+    "kappa_low": 0.61,
+    "kappa_high": 0.768,
+    "constant_mae": 1.733
+   },
+   {
+    "group": "with a negation word",
+    "reviews": 412,
+    "products": 236,
+    "mae": 0.709,
+    "mae_low": 0.631,
+    "mae_high": 0.792,
+    "kappa": 0.722,
+    "kappa_low": 0.669,
+    "kappa_high": 0.769,
+    "constant_mae": 1.947
+   },
+   {
+    "group": "no negation word",
+    "reviews": 552,
+    "products": 287,
+    "mae": 0.603,
+    "mae_low": 0.539,
+    "mae_high": 0.669,
+    "kappa": 0.579,
+    "kappa_low": 0.496,
+    "kappa_high": 0.649,
+    "constant_mae": 0.859
+   },
+   {
+    "group": "internet spelling",
+    "reviews": 124,
+    "products": 83,
+    "mae": 0.661,
+    "mae_low": 0.522,
+    "mae_high": 0.813,
+    "kappa": 0.756,
+    "kappa_low": 0.666,
+    "kappa_high": 0.831,
+    "constant_mae": 1.516
+   },
+   {
+    "group": "standard spelling",
+    "reviews": 840,
+    "products": 415,
+    "mae": 0.646,
+    "mae_low": 0.591,
+    "mae_high": 0.698,
+    "kappa": 0.782,
+    "kappa_low": 0.748,
+    "kappa_high": 0.81,
+    "constant_mae": 1.295
+   },
+   {
+    "group": "rare product (1 or 2 reviews)",
+    "reviews": 435,
+    "products": 389,
+    "mae": 0.621,
+    "mae_low": 0.545,
+    "mae_high": 0.698,
+    "kappa": 0.786,
+    "kappa_low": 0.739,
+    "kappa_high": 0.826,
+    "constant_mae": 1.326
+   },
+   {
+    "group": "popular product (10 or more)",
+    "reviews": 320,
+    "products": 16,
+    "mae": 0.65,
+    "mae_low": 0.565,
+    "mae_high": 0.746,
+    "kappa": 0.774,
+    "kappa_low": 0.711,
+    "kappa_high": 0.821,
+    "constant_mae": 1.294
+   }
+  ]
+ }
+}
