@@ -4,7 +4,7 @@ What it does: trains the word model on the real sample, explains one answer, or 
 Who calls it: `python tasks.py up` and `python tasks.py rate "text"`.
 What it returns: an exit code; text on the screen; a local page until Ctrl+C.
 
-    rate "não gostei" -> train_words(real reviews) -> stars, doubt, pushes -> screen
+    rate "não gostei" (I did not like it) -> train_words(real reviews) -> stars, doubt, pushes -> screen
     up                -> the same for three examples -> http://127.0.0.1:8160 -> docs/index.html
 """
 
@@ -45,7 +45,7 @@ from review_rating.study import train_words
 DOCS = Path(__file__).resolve().parents[2] / "docs"
 # Tried in order, so a second copy of the project can run at the same time.
 PORTS = range(8160, 8170)
-# One clear case, one trap and one text without any known word.
+# "Arrived fast, very good, I recommend it", "great for people who like to get angry", and no real word.
 EXAMPLES = ("Chegou rápido, muito bom, recomendo", "Ótimo para quem gosta de passar raiva", "Zzzz qwerty")
 
 

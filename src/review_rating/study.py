@@ -31,7 +31,7 @@ from pathlib import Path
 from review_rating.generator import Level, write_reviews
 
 # The measures and the abstention rule.
-from review_rating.metrics import abstention, limit_for, reliability, score
+from review_rating.metrics import abstention, gain, limit_for, reliability, score
 
 # The two models that need no download.
 from review_rating.models import Constant, Rating, WordModel
@@ -50,6 +50,8 @@ from review_rating.words import plain, terms
 
 # The file that figures, page and README all read.
 RESULTS = Path(__file__).resolve().parents[2] / "docs" / "results.json"
+# Two small models for the simulator; the page reads this file.
+SIMULATOR = RESULTS.parent / "site" / "models.json"
 # Penalties to choose from; the choice never sees the test side.
 STRENGTHS = (3e-5, 1e-4, 3e-4, 1e-3)
 # Words that turn a meaning in Portuguese, after accents are removed.
@@ -191,16 +193,30 @@ def transfer(synthetic: Sequence[Review], real: Sequence[Review]) -> dict[str, R
 
 
 # The question of every project: how many labels do we have to pay for?
-def label_curve(real: Sequence[Review]) -> list[Row]:
-    """Measure the word model with more and more real labels."""
+def label_curve(synthetic: Sequence[Review], real: Sequence[Review]) -> list[Row]:
+    """Measure the word model with more and more real labels, against synthetic training."""
     # The test side stays the same for each size.
     train, test = by_product(real)
     # Small steps first, because the gain is there.
     sizes = [100, 200, 300, 500, 1000, 2000, len(train)]
     # A fixed penalty, because a hundred labels are too few to choose one.
     models = [WordModel.fit(texts(train[:size]), stars(train[:size]), 1e-4) for size in sizes]
+    # Truth and groups are the same for each comparison.
+    truth, products = stars(test), [review.product for review in test]
+    # The rival has read thousands of invented reviews and no real one.
+    rival = [rating.stars for rating in train_words(by_product(synthetic)[0])[0].rate(texts(test))]
     # One entry per size.
-    return [{"labels": n, **measure(test, m.rate(texts(test)))} for n, m in zip(sizes, models, strict=True)]
+    rows: list[Row] = []
+    # From few labels to all of them.
+    for size, model in zip(sizes, models, strict=True):
+        # The answers of this size.
+        ratings = model.rate(texts(test))
+        # Both answer the same texts, so the gain has its own interval.
+        better = gain(truth, rival, [rating.stars for rating in ratings], products)
+        # Score and gain in one entry.
+        rows.append({"labels": size, **measure(test, ratings), "gain_over_synthetic": better})
+    # Ready for the figure.
+    return rows
 
 
 # Spelling is detected from the text, because real reviews carry no marks.
@@ -296,12 +312,27 @@ def run() -> dict[str, object]:
         # From invented text to real text.
         "transfer": transfer(synthetic, real),
         # What real labels buy.
-        "labels": label_curve(real),
+        "labels": label_curve(synthetic, real),
         # What mistakes pretend to buy.
         "leaks": leaks(synthetic, real),
         # Who pays for the errors.
         "groups": {"synthetic": group_errors(synthetic), "public": group_errors(real)},
     }
+
+
+# The simulator shows the central trap: one model that saw the test products and one that did not.
+def simulator_models() -> str:
+    """Return the honest and the leaked word model as JSON for the browser."""
+    # Synthetic text only: weights learned from the public corpus would carry its licence.
+    reviews = write_reviews(Level.NEW_WORDS)
+    # The honest side.
+    train, _ = by_product(reviews)
+    # Penalty and limit come from the training side.
+    strength, limit = tune(train)
+    # Both models use the same penalty, so the data is the only difference.
+    models = [WordModel.fit(texts(data), stars(data), strength).export() for data in (train, reviews)]
+    # Joined as text, because export() already returns JSON.
+    return f'{{"limit":{limit},"honest":{models[0]},"leaked":{models[1]}}}\n'
 
 
 # The command line version, used by the demo task.
@@ -311,7 +342,9 @@ def main() -> None:
     results = run()
     # Readable JSON gives small differences in Git.
     RESULTS.write_text(json.dumps(results, indent=1, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
-    # A header for the two short tables.
+    # The models for the page come from the same run.
+    SIMULATOR.write_text(simulator_models(), encoding="utf-8", newline="\n")
+    # A header for the table.
     print(f"{'level':<12}{'constant MAE':>14}{'words MAE':>11}{'words kappa':>13}{'second reader':>15}")
     # The ladder, one line per level.
     for step in ladder_lines(results):

@@ -56,7 +56,7 @@ class Level(IntEnum):
     GRAMMAR = 1
     # Good and bad opinions in the same review.
     MIXED = 2
-    # "Não é ruim" and other turned meanings.
+    # "Não é ruim" (it is not bad) and other turned meanings.
     NEGATION = 3
     # Praise that means the opposite.
     IRONY = 4
@@ -106,7 +106,7 @@ class Writer:
     # Portuguese adjectives agree with the noun.
     def adjective(self, strength: int, new: bool = False, feminine: bool = False) -> str:
         """Choose an adjective in the right gender."""
-        # Entries look like "bom/boa".
+        # Entries look like "bom/boa": good, masculine and feminine.
         return self.pick("adjectives", strength, new).split("/")[1 if feminine else 0]
 
     # Slots keep the templates short and the number of sentences large.
@@ -138,7 +138,7 @@ class Writer:
             traits.add("regional")
             # These words exist in one region and may be unknown elsewhere.
             return str(self.random.choice(WORDS["regional"][str(strength)]))
-        # At least one clause in four turns its meaning with a "não".
+        # At least one clause in four turns its meaning with a "não" (not).
         if self.level >= Level.NEGATION and draw < 0.45:
             # The mark lets the study measure this group alone.
             traits.add("negation")
@@ -146,7 +146,7 @@ class Writer:
             return self.fill(self.random.choice(WORDS["negated"][str(strength)]))
         # Many of the rest are general clauses.
         if draw < 0.7:
-            # For example "superou as expectativas".
+            # For example "superou as expectativas" (better than expected).
             return self.pick("clauses", strength, new)
         # The others judge one part of the product.
         aspect = self.random.choice(WORDS["aspects"]["new" if new and self.random.random() < 0.5 else "known"])

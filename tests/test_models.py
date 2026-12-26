@@ -88,7 +88,7 @@ def test_words_are_cleaned_and_paired() -> None:
 # Our formula is written by hand so that the browser can repeat it; the library is the referee.
 def test_weights_equal_scikit_learn() -> None:
     """The TF-IDF weights are the same as those of scikit-learn."""
-    # Texts with repeated words.
+    # Good, not good, bad and not broken, with repeated words.
     batch = ["bom bom produto", "não é bom", "produto ruim ruim ruim", "bom produto, não quebrou"]
     # The library with the same choices.
     judge = TfidfVectorizer(analyzer=terms, sublinear_tf=True).fit(batch)
@@ -163,7 +163,7 @@ def test_chances_add_up_and_follow_the_score(model: WordModel) -> None:
 # The explanation must be the real reason, not a story.
 def test_the_pushes_are_the_whole_answer(model: WordModel) -> None:
     """The sum of the pushes gives exactly the chances of the answer."""
-    # A text with a turn.
+    # "It is not bad, but I expected more for the price": a text with a turn.
     text = "não é ruim, mas esperava mais pelo preço"
     # Add up the parts.
     total = sum(model.pushes(text).values())
@@ -290,7 +290,7 @@ def test_the_missing_language_model_is_explained(tmp_path: Path) -> None:
 # The command line is the first contact with the project.
 def test_the_command_line_rates_one_text(capsys: pytest.CaptureFixture[str]) -> None:
     """A clear text gets stars and reasons; a wrong command gets help."""
-    # A clearly good text.
+    # "Excellent product, highly recommended": a clearly good text.
     assert main(["rate", "excelente produto, recomendo muito"]) == 0
     # The answer and a reason.
     shown = capsys.readouterr().out

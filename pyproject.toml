@@ -62,6 +62,10 @@ select = ["E", "F", "I", "UP", "B", "SIM", "C4", "PIE", "RET"]
 [tool.ruff.lint.per-file-ignores]
 # HTML inside Python reads better on one long line.
 "tools/page.py" = ["E501"]
+# Sentences of figures and page are easier to translate and to review on one line.
+"tools/build_docs.py" = ["E501"]
+# Drawing data in one row shows the scene at a glance.
+"tools/scene.py" = ["E501"]
 # The version check protects people with an old Python, who run this file before anything is installed.
 "tasks.py" = ["UP036"]
 # The tools are scripts, so the tests add their folder before the import.

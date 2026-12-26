@@ -4,6 +4,7 @@ What it does: removes accents and capitals, finds words, and joins neighbours in
 Who calls it: models.py for training; split.py to find copies; docs/site/simulator.js repeats the same rules.
 What it returns: a list of words and pairs in reading order.
 
+    I did not like it:
     "Não gostei!" -> plain() -> "nao gostei" -> terms() -> ["nao", "gostei", "nao gostei"]
 """
 
@@ -34,7 +35,7 @@ def plain(text: str) -> str:
     return " ".join(WORD.findall(letters))
 
 
-# Pairs are the only reason why "não gostei" differs from "gostei".
+# Only pairs tell "não gostei" (I did not like it) from "gostei" (I liked it) with a "não" elsewhere.
 def terms(text: str) -> list[str]:
     """Return single words, then pairs of neighbours."""
     # The cleaned words, in order.

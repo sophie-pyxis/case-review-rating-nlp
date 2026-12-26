@@ -429,7 +429,12 @@
    "mae_high": 1.122,
    "kappa": 0.479,
    "kappa_low": 0.428,
-   "kappa_high": 0.523
+   "kappa_high": 0.523,
+   "gain_over_synthetic": {
+    "stars": 0.047,
+    "low": -0.039,
+    "high": 0.134
+   }
   },
   {
    "labels": 200,
@@ -440,7 +445,12 @@
    "mae_high": 1.041,
    "kappa": 0.567,
    "kappa_low": 0.522,
-   "kappa_high": 0.605
+   "kappa_high": 0.605,
+   "gain_over_synthetic": {
+    "stars": 0.118,
+    "low": 0.039,
+    "high": 0.204
+   }
   },
   {
    "labels": 300,
@@ -451,7 +461,12 @@
    "mae_high": 0.958,
    "kappa": 0.639,
    "kappa_low": 0.595,
-   "kappa_high": 0.679
+   "kappa_high": 0.679,
+   "gain_over_synthetic": {
+    "stars": 0.21,
+    "low": 0.131,
+    "high": 0.283
+   }
   },
   {
    "labels": 500,
@@ -462,7 +477,12 @@
    "mae_high": 0.857,
    "kappa": 0.695,
    "kappa_low": 0.658,
-   "kappa_high": 0.73
+   "kappa_high": 0.73,
+   "gain_over_synthetic": {
+    "stars": 0.293,
+    "low": 0.222,
+    "high": 0.365
+   }
   },
   {
    "labels": 1000,
@@ -473,7 +493,12 @@
    "mae_high": 0.798,
    "kappa": 0.728,
    "kappa_low": 0.685,
-   "kappa_high": 0.763
+   "kappa_high": 0.763,
+   "gain_over_synthetic": {
+    "stars": 0.359,
+    "low": 0.282,
+    "high": 0.439
+   }
   },
   {
    "labels": 2000,
@@ -484,7 +509,12 @@
    "mae_high": 0.713,
    "kappa": 0.767,
    "kappa_low": 0.735,
-   "kappa_high": 0.794
+   "kappa_high": 0.794,
+   "gain_over_synthetic": {
+    "stars": 0.44,
+    "low": 0.371,
+    "high": 0.514
+   }
   },
   {
    "labels": 3052,
@@ -495,7 +525,12 @@
    "mae_high": 0.701,
    "kappa": 0.781,
    "kappa_low": 0.751,
-   "kappa_high": 0.81
+   "kappa_high": 0.81,
+   "gain_over_synthetic": {
+    "stars": 0.448,
+    "low": 0.383,
+    "high": 0.522
+   }
   }
  ],
  "leaks": {
