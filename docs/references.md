@@ -1,17 +1,29 @@
-# Sources: Star rating from review text
+**English** | [Português](pt-BR/references.md)
 
-Each source is here because it supports a choice in this repository.
+# Sources: star rating from review text
 
-| Source | What it supports here | Type | Link |
+Each source is here because it supports a choice in this repository. All were checked on 26 December 2026. "Opened" means that we read the page or the file. "Record confirmed" means that title, authors, year and venue were confirmed, but the full text is behind a paywall and was not read again for this version.
+
+| Source | Type | What it supports here | Check |
 |---|---|---|---|
-| Kaufman, S., Rosset, S., Perlich, C. and Stitelman, O. (2012). Leakage in data mining: formulation, detection, and avoidance. *ACM Transactions on Knowledge Discovery from Data*, 6(4). | The four leaks and how to find them | Article | [open](https://doi.org/10.1145/2382577.2382579) |
-| Pang, B. and Lee, L. (2005). Seeing stars: exploiting class relationships for sentiment categorization with respect to rating scales. *ACL 2005*. | Stars are ordered, so treat them as ordered | Article | [open](https://doi.org/10.3115/1219840.1219855) |
-| Cohen, J. (1968). Weighted kappa: nominal scale agreement with provision for scaled disagreement or partial credit. *Psychological Bulletin*, 70(4). | Quadratic kappa | Article | [open](https://doi.org/10.1037/h0026256) |
-| Souza, F., Nogueira, R. and Lotufo, R. (2020). BERTimbau: pretrained BERT models for Brazilian Portuguese. *BRACIS 2020*. | The next step for Portuguese | Article, Unicamp and NeuralMind | [open](https://doi.org/10.1007/978-3-030-61377-8_28) |
-| Breck, E., Cai, S., Nielsen, E., Salib, M. and Sculley, D. (2017). The ML test score: a rubric for ML production readiness and technical debt reduction. *IEEE Big Data*. | Tests around the model | Article, Google | [open](https://doi.org/10.1109/BigData.2017.8258038) |
-| ISO/IEC/IEEE 42010:2022. *Architecture description*. | Stakeholders, concerns and views in `docs/architecture.md` | Standard | [open](https://www.iso.org/standard/74393.html) |
-| ISO/IEC 25010:2023. *Product quality model*. | Names of the quality attributes | Standard | [open](https://www.iso.org/standard/78176.html) |
-| Brown, S. *The C4 model for visualising software architecture*. | Context and container levels of the diagrams | Method | [open](https://c4model.com) |
-| The Open Group (2022). *The TOGAF Standard, 10th Edition*. | Phases where each document belongs | Framework | [open](https://www.opengroup.org/togaf) |
-| Nygard, M. (2011). Documenting architecture decisions. | Format of the decision records | Technical article | [open](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) |
-| Potvin, R. and Levenberg, J. (2016). Why Google stores billions of lines of code in a single repository. *Communications of the ACM*, 59(7). | Small commits straight to `main` | Article, Google | [open](https://doi.org/10.1145/2854146) |
+| [Pang, B. and Lee, L. (2005). *Seeing stars: exploiting class relationships for sentiment categorization with respect to rating scales*. ACL 2005, pp. 115–124.](https://aclanthology.org/P05-1015/) | Peer-reviewed paper | Stars are ordered: three is closer to four than to one. Even people do not tell small differences apart every time | opened |
+| [Real, L., Oshiro, M. and Mafra, A. (2019). *B2W-Reviews01: an open product reviews corpus*. STIL 2019.](https://github.com/americanas-tech/b2w-reviews01) | Peer-reviewed paper | The real reviews, their licence, and the field “recommend to a friend” | opened |
+| [Souza, F. D. (2022). *Embedding generation for text classification of user reviews in Brazilian Portuguese: from bag-of-words to transformers*. Master's dissertation, COPPE/UFRJ.](https://electra.pee.ufrj.br/pee/index.php/pt/producao-academica/dissertacoes-de-mestrado/2022-1/2016033488-embedding-generation-for-text-classification-of-user-reviews-in-brazilian-portuguese-from-bag-of-words-to-transformers/file) | Master's dissertation | Fine-tuned transformers won on five Brazilian corpora for the simpler question “positive or negative”. It is why fine-tuning is the next step to try | opened |
+| [Ribeiro, M. T., Wu, T., Guestrin, C. and Singh, S. (2020). *Beyond accuracy: behavioral testing of NLP models with CheckList*. ACL 2020.](https://aclanthology.org/2020.acl-main.442/) | Peer-reviewed paper | One score on held-out data overstates a model; test one ability at a time. The eight levels and the traps of the simulator follow this idea | opened |
+| [Reimers, N. and Gurevych, I. (2020). *Making monolingual sentence embeddings multilingual using knowledge distillation*. EMNLP 2020.](https://aclanthology.org/2020.emnlp-main.365/) | Peer-reviewed paper | How one sentence encoder learns many languages | opened |
+| [Guo, C., Pleiss, G., Sun, Y. and Weinberger, K. Q. (2017). *On calibration of modern neural networks*. ICML 2017, PMLR 70.](https://proceedings.mlr.press/v70/guo17a.html) | Peer-reviewed paper | A model can be right often and still promise too much; the gap measures it | opened |
+| [McCullagh, P. (1980). *Regression models for ordinal data*. Journal of the Royal Statistical Society, Series B, 42(2).](https://doi.org/10.1111/j.2517-6161.1980.tb01109.x) | Peer-reviewed paper | One score and ordered cuts, the form of the word model | record confirmed at Crossref |
+| [Cohen, J. (1968). *Weighted kappa: nominal scale agreement provision for scaled disagreement or partial credit*. Psychological Bulletin, 70(4).](https://doi.org/10.1037/h0026256) | Peer-reviewed paper | The kappa that counts the size of a disagreement | record confirmed at Crossref |
+| [Efron, B. (1979). *Bootstrap methods: another look at the jackknife*. The Annals of Statistics, 7(1).](https://doi.org/10.1214/aos/1176344552) | Peer-reviewed paper | Intervals by drawing the data again, here by whole products | record confirmed at Crossref |
+| [Chow, C. K. (1970). *On optimum recognition error and reject tradeoff*. IEEE Transactions on Information Theory, 16(1).](https://doi.org/10.1109/TIT.1970.1054406) | Peer-reviewed paper | The right of a model to refuse an answer, and its price | record confirmed at Crossref |
+| [Kaufman, S., Rosset, S., Perlich, C. and Stitelman, O. (2012). *Leakage in data mining: formulation, detection, and avoidance*. ACM Transactions on Knowledge Discovery from Data, 6(4).](https://doi.org/10.1145/2382577.2382579) | Peer-reviewed paper | Fields and copies that bring the answer into the training | record confirmed at Crossref |
+| [Breck, E., Cai, S., Nielsen, E., Salib, M. and Sculley, D. (2017). *The ML test score: a rubric for ML production readiness and technical debt reduction*. IEEE Big Data 2017.](https://doi.org/10.1109/BigData.2017.8258038) | Peer-reviewed paper | Tests around a model, not only a score | record confirmed at Crossref |
+| [ISO/IEC/IEEE 42010:2022. *Software, systems and enterprise: architecture description*.](https://www.iso.org/standard/74393.html) | Standard | Readers, concerns and views in the architecture document | official listing confirmed |
+| [ISO/IEC 25010:2023. *Product quality model*.](https://www.iso.org/standard/78176.html) | Standard | Names of the quality attributes | official listing confirmed |
+| [The Open Group. *The TOGAF Standard, 10th Edition*.](https://www.opengroup.org/togaf) | Standard | Phases where each document belongs | opened |
+| [scikit-learn 1.10 user guide, section 1.16. *Probability calibration*.](https://scikit-learn.org/stable/modules/calibration.html) | Official documentation | How to read a reliability curve | opened |
+| [SciPy 1.18 manual. *minimize(method='L-BFGS-B')*.](https://docs.scipy.org/doc/scipy/reference/optimize.minimize-lbfgsb.html) | Official documentation | The two stopping rules of the training | opened |
+| [Hugging Face. *Model card of paraphrase-multilingual-MiniLM-L12-v2*.](https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2) | Official documentation | Licence, 384 numbers per text, limit of 128 pieces, average of the pieces | opened |
+| [Creative Commons. *CC BY-NC-SA 4.0*.](https://creativecommons.org/licenses/by-nc-sa/4.0/) | Official documentation | What the licence of the real sample allows | opened |
+| [Brown, S. *The C4 model for visualising software architecture*.](https://c4model.com) | Signed technical article | Context and container figures | opened |
+| [Nygard, M. (2011). *Documenting architecture decisions*. Cognitect.](https://cognitect.com/blog/2011/11/15/documenting-architecture-decisions) | Signed technical article | Format of the decision records | opened |

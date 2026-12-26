@@ -1,6 +1,8 @@
+**English** | [Português](README.pt-BR.md)
+
 # Real reviews: a sample of B2W-Reviews01
 
-**Licence of this folder: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), not MIT.** You may copy, share and adapt this file for non-commercial purposes, with credit and under the same licence. For a commercial use, delete this folder: the synthetic study still works, and the commands that need real text say what is missing.
+**Licence of this folder: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), not MIT.** You may copy, share and adapt this file for non-commercial purposes, with credit and under the same licence. For a commercial use, delete this folder: the generator and the synthetic tests still work, and the commands that need real text say what is missing.
 
 **Credit:** B2W Digital. Real, L., Oshiro, M. and Mafra, A. (2019). *B2W-Reviews01: an open product reviews corpus*. STIL 2019. Official source: <https://github.com/americanas-tech/b2w-reviews01>. The licence text in its README was read on 25 December 2026.
 

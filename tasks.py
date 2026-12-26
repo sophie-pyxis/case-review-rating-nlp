@@ -44,7 +44,7 @@ PYTHON = VENV / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
 TASKS: dict[str, list[list[str]]] = {
     # Show three rated texts, then open the page on this computer.
     "up": [["-m", "review_rating.app", "up"]],
-    # Rate one text: python tasks.py rate "não gostei".
+    # Rate one text, here "I did not like it": python tasks.py rate "não gostei".
     "rate": [["-m", "review_rating.app", "rate"]],
     # All tests, without the network.
     "test": [["-m", "pytest", "-q"]],
