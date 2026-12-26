@@ -1,0 +1,4 @@
+* text=auto eol=lf
+docs/index.html linguist-generated=true
+docs/img/*.svg linguist-generated=true
+data/public/reviews.csv linguist-vendored=true

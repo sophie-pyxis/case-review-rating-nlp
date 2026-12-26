@@ -1,32 +1,86 @@
+# How the package is built.
 [build-system]
-requires = ["setuptools>=77"]
+# The builder is locked in requirements.lock as well.
+requires = ["setuptools>=77", "wheel"]
+# The standard backend of Python projects.
 build-backend = "setuptools.build_meta"
 
+# What the package is.
 [project]
+# The name used by pip.
 name = "review-rating"
-version = "1.0.0"
+# Version two: new data, new model, new study.
+version = "2.0.0"
+# One sentence for package lists.
 description = "Predicting a 1 to 5 rating from a Portuguese review, with an honest test."
+# The long text comes from the README.
 readme = "README.md"
-requires-python = ">=3.11"
+# The type statement needs 3.12.
+requires-python = ">=3.12"
+# The code only; data/public has its own licence.
 license = "MIT"
+# The author of this case.
 authors = [{ name = "Sophie Pyxis" }]
-dependencies = ["numpy>=2", "pandas>=2.2", "scikit-learn>=1.5"]
+# Arrays, sparse tables and the optimiser; nothing else runs in the normal path.
+dependencies = ["numpy>=2.4", "scipy>=1.17"]
 
+# Tools for people who change the code.
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff>=0.8"]
+# Tests, style, types, and scikit-learn only as a second opinion on our formulas.
+dev = ["pytest>=9", "ruff>=0.15", "mypy>=2", "scipy-stubs>=1.17", "scikit-learn>=1.8"]
+# The language model; locked apart in requirements-lm.lock, because it is large and has no wheel for 3.15 yet.
+lm = ["onnxruntime>=1.30", "tokenizers>=1.0"]
 
-[project.scripts]
-review-rating = "review_rating.model:main"
-
+# Where the package lives.
 [tool.setuptools.packages.find]
+# The src folder stops tests from importing files by accident.
 where = ["src"]
 
+# Files that are not Python.
+[tool.setuptools.package-data]
+# The word lists of the generator.
+review_rating = ["*.json"]
+
+# Settings of the tests.
 [tool.pytest.ini_options]
+# Only this folder has tests.
 testpaths = ["tests"]
 
+# Settings of the style check.
 [tool.ruff]
-line-length = 100
-src = ["src", "tests"]
+# Room for a comment beside the code.
+line-length = 120
+# Helps the import order to know our own modules.
+src = ["src", "tools", "tests"]
 
+# Which mistakes to look for.
 [tool.ruff.lint]
-select = ["E", "F", "I", "UP", "B", "SIM"]
+# Errors, imports, modern syntax, likely bugs and needless code.
+select = ["E", "F", "I", "UP", "B", "SIM", "C4", "PIE", "RET"]
+
+# Exceptions, one by one.
+[tool.ruff.lint.per-file-ignores]
+# HTML inside Python reads better on one long line.
+"tools/page.py" = ["E501"]
+# The version check protects people with an old Python, who run this file before anything is installed.
+"tasks.py" = ["UP036"]
+# The tools are scripts, so the tests add their folder before the import.
+"tests/*" = ["E402"]
+
+# Type check settings, for mypy.
+[tool.mypy]
+# All rules on.
+strict = true
+# Our code, tools and tests.
+files = ["src", "tools", "tests"]
+# A list works on every system; a text with a colon would fail on Windows.
+mypy_path = ["src", "tools"]
+# The oldest supported version finds syntax that is too new.
+python_version = "3.12"
+
+# scikit-learn ships no types.
+[[tool.mypy.overrides]]
+# Used only in tests.
+module = "sklearn.*"
+# The rest of the check still applies.
+ignore_missing_imports = true
