@@ -6,6 +6,13 @@
 
 Prever uma nota de 1 a 5 a partir de uma avaliação em português, com um teste honesto. **[Abra a página interativa](https://sophie-pyxis.github.io/case-review-rating-nlp/pt/)** e tente enganar o modelo.
 
+<!-- portfolio:top -->
+[![Página interativa](https://img.shields.io/badge/P%C3%A1gina%20interativa-14181b?style=for-the-badge&logo=html5&logoColor=b8f5d0)](https://sophie-pyxis.github.io/case-review-rating-nlp/pt/)
+[![In English](https://img.shields.io/badge/In%20English-14181b?style=for-the-badge&logo=googletranslate&logoColor=8fd3ff)](https://sophie-pyxis.github.io/case-review-rating-nlp/)
+[![Testes](https://img.shields.io/github/actions/workflow/status/sophie-pyxis/case-review-rating-nlp/ci.yml?branch=main&style=for-the-badge&label=testes&labelColor=14181b)](https://github.com/sophie-pyxis/case-review-rating-nlp/actions/workflows/ci.yml)
+[![Licença MIT](https://img.shields.io/badge/Licen%C3%A7a%20MIT-14181b?style=for-the-badge)](LICENSE)
+<!-- /portfolio:top -->
+
 > **Estudo de caso para mentoria.** Inspirado em desafios de contratação que já fiz e em processos que já conduzi, no setor de tecnologia jurídica. Reescrito do zero com dados sintéticos e públicos, sem vínculo com nenhuma empresa. Tenho mais de 12 anos em dados, incluindo pesquisa, e já liderei e contratei times de dados.
 
 > **Por que este repositório foi refeito.** Ele substitui uma versão anterior minha. Em 2026, refiz a arquitetura, o código, os testes e a documentação com os padrões que aprendi na prática e que hoje ensino em mentorias. O resultado é um case para estudar, apresentar e discutir.
@@ -121,6 +128,18 @@ Não está provado que o modelo de linguagem com treino real seja melhor: compar
 | [language_model.py](src/review_rating/language_model.py) | O adaptador para um modelo de linguagem local |
 
 O código e os comentários estão em inglês; a página mostra cada explicação também em português. Documentos: [arquitetura](docs/pt-BR/architecture.md), [guia de mentoria](docs/pt-BR/mentoring.md), [fontes](docs/pt-BR/references.md), [modelo de linguagem](docs/pt-BR/language-model.md).
+
+<!-- portfolio:bottom -->
+## Mais deste portfólio
+
+<table><tr>
+<td width="33%" valign="top"><a href="https://github.com/sophie-pyxis/case-ml-scoring-api/blob/main/README.pt-BR.md"><img src="https://raw.githubusercontent.com/sophie-pyxis/case-ml-scoring-api/main/docs/img/pt/hero.svg" width="100%" alt="Três cartas iguais voam até um mostrador aceso e sai um único selo"></a><br><b><a href="https://github.com/sophie-pyxis/case-ml-scoring-api/blob/main/README.pt-BR.md">API de escore de crédito</a></b></td>
+<td width="33%" valign="top"><a href="https://github.com/sophie-pyxis/lol-win-prediction/blob/main/README.pt-BR.md"><img src="https://raw.githubusercontent.com/sophie-pyxis/lol-win-prediction/main/docs/img/pt/hero.svg" width="100%" alt="Duas constelações espelhadas de cinco sigilos abstratos se encaram sobre um rio luminoso"></a><br><b><a href="https://github.com/sophie-pyxis/lol-win-prediction/blob/main/README.pt-BR.md">Previsão de vitória pelas escalações do LoL</a></b></td>
+<td width="33%" valign="top"><a href="https://github.com/sophie-pyxis/sopa-ontology-graph/blob/main/README.pt-BR.md"><img src="https://raw.githubusercontent.com/sophie-pyxis/sopa-ontology-graph/main/docs/img/pt/hero.svg" width="100%" alt="À noite, à beira de um porto, papéis caem numa panela acesa de sopa de letrinhas, e o vapor vira uma constelação de fatos ligados"></a><br><b><a href="https://github.com/sophie-pyxis/sopa-ontology-graph/blob/main/README.pt-BR.md">SOPA Ontology Graph</a></b></td>
+</tr></table>
+
+[Todos os projetos](https://github.com/sophie-pyxis/sophie-pyxis/blob/main/README.pt-BR.md#projetos-em-destaque) · [Site](https://sophie-pyxis.github.io/?lang=pt) · [LinkedIn](https://www.linkedin.com/in/sophie-pyxis/) · [Artigos](https://dev.to/sophie-pyxis)
+<!-- /portfolio:bottom -->
 
 ## Licença e créditos
 
