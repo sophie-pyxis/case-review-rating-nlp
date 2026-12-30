@@ -127,7 +127,7 @@ Não está provado que o modelo de linguagem com treino real seja melhor: compar
 | [study.py](src/review_rating/study.py) | Todos os experimentos e todos os números |
 | [language_model.py](src/review_rating/language_model.py) | O adaptador para um modelo de linguagem local |
 
-O código e os comentários estão em inglês; a página mostra cada explicação também em português. Documentos: [arquitetura](docs/pt-BR/architecture.md), [guia de mentoria](docs/pt-BR/mentoring.md), [fontes](docs/pt-BR/references.md), [modelo de linguagem](docs/pt-BR/language-model.md).
+O código e os comentários estão em inglês; a página mostra cada explicação também em português. Documentos: [arquitetura](docs/pt-BR/architecture.md), [guia de mentoria](docs/pt-BR/mentoring.md) (com as mesmas ideias em outros repositórios), [fontes](docs/pt-BR/references.md), [modelo de linguagem](docs/pt-BR/language-model.md).
 
 <!-- portfolio:bottom -->
 ## Mais deste portfólio

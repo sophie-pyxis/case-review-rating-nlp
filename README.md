@@ -127,7 +127,7 @@ The language model with real training is not proved better: compared on the same
 | [study.py](src/review_rating/study.py) | Every experiment and every number |
 | [language_model.py](src/review_rating/language_model.py) | The adapter for a local language model |
 
-Documents: [architecture](docs/architecture.md), [mentoring guide](docs/mentoring.md), [sources](docs/references.md), [language model](docs/language-model.md).
+Documents: [architecture](docs/architecture.md), [mentoring guide](docs/mentoring.md) (with the same ideas in other repositories), [sources](docs/references.md), [language model](docs/language-model.md).
 
 <!-- portfolio:bottom -->
 ## More from this portfolio

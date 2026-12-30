@@ -46,3 +46,19 @@ Read the README first. Answer alone, then compare. Each question says what a goo
 | Senior engineer | A correct solution, its tests and the ways in which it fails |
 | Principal engineer | The refused option, what breaks at ten times the volume, and the cost |
 | Principal architect | Who owns the decision, when to look at it again, and what it asks from other teams |
+
+## The same idea in other repositories
+
+Read the two decisions side by side. The idea is the same, and the reasons are not.
+
+| Idea | Here | There |
+|---|---|---|
+| Doubt goes to a person | [0008](adr/0008-abstain-when-in-doubt.md) | [ADR Hub: the person decides](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/adr/0013-the-person-decides.md) |
+| A better score is not enough to adopt a model | [0007](adr/0007-optional-language-model.md) | [LoL line-ups: no pair effects](https://github.com/sophie-pyxis/lol-win-prediction/blob/main/docs/adr/0007-no-pair-effects.md) |
+| Say what invented data can prove | [0006](adr/0006-real-reviews-as-judge.md) | [LoL line-ups: simulated matches only](https://github.com/sophie-pyxis/lol-win-prediction/blob/main/docs/adr/0008-simulated-matches-only.md) |
+
+**Compare.** Here a person receives the texts in doubt; in ADR Hub a person receives at most five questions at a time. How would you choose that limit for this case?
+
+Which level would each decision have in your company, and who would approve it? The [decision guide](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/decision-guide.md) of ADR Hub helps you to answer.
+
+The free course [Sopa Architecture Formation](https://sophie-pyxis.github.io/sopa-architecture-formation/#casos) lists the lessons that use this repository.

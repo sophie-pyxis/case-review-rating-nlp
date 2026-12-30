@@ -46,3 +46,19 @@ Leia o README primeiro. Responda sozinho e depois compare. Cada pergunta diz o q
 | Engenheiro sênior | Uma solução correta, os testes e as formas como ela falha |
 | Engenheiro principal | A opção recusada, o que quebra com dez vezes o volume e o custo |
 | Arquiteto principal | Quem é dono da decisão, quando revê-la e o que ela pede de outros times |
+
+## A mesma ideia em outros repositórios
+
+Leia as duas decisões lado a lado. A ideia é a mesma, e os motivos não.
+
+| Ideia | Aqui | Lá |
+|---|---|---|
+| A dúvida vai para uma pessoa | [0008](adr/0008-abstain-when-in-doubt.md) | [ADR Hub: a pessoa decide](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/pt-BR/adr/0013-the-person-decides.md) |
+| Um resultado melhor não basta para adotar um modelo | [0007](adr/0007-optional-language-model.md) | [Escalações de LoL: sem efeito de pares](https://github.com/sophie-pyxis/lol-win-prediction/blob/main/docs/pt-BR/adr/0007-no-pair-effects.md) |
+| Dizer o que dados inventados conseguem provar | [0006](adr/0006-real-reviews-as-judge.md) | [Escalações de LoL: só partidas simuladas](https://github.com/sophie-pyxis/lol-win-prediction/blob/main/docs/pt-BR/adr/0008-simulated-matches-only.md) |
+
+**Compare.** Aqui uma pessoa recebe os textos em dúvida; no ADR Hub ela recebe no máximo cinco perguntas por vez. Como você escolheria esse limite para este caso?
+
+Que nível cada decisão teria na sua empresa, e quem aprovaria? O [guia de decisão](https://github.com/sophie-pyxis/adr_hub/blob/main/docs/pt-BR/decision-guide.md) do ADR Hub ajuda a responder.
+
+O curso gratuito [Sopa Architecture Formation](https://sophie-pyxis.github.io/sopa-architecture-formation/pt/#casos) mostra as aulas que usam este repositório.
